@@ -5,3 +5,7 @@
 * Maybe there is a signal of soil moisture being too high? (Though Victor shows it does not show up in full model plots as missing.) 
 * Try VPD instead of soil moisture? (Lizzie likes this idea)
 * Ben made lots of suggestions on how to model soil moisture (what parts of WLDAS to use etc.) where I did not take notes but Victor did. 
+* Part of challenge is the sites that we're starting with....
+
+### 9 April 2025 notes
+* [Notes for this are in issue 9](https://github.com/vvandermeersch/climategrowthshifts/issues/9)
