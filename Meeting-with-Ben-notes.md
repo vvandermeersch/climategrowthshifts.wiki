@@ -6,6 +6,7 @@
 * Try VPD instead of soil moisture? (Lizzie likes this idea)
 * Ben made lots of suggestions on how to model soil moisture (what parts of WLDAS to use etc.) where I did not take notes but Victor did. 
 * Part of challenge is the sites that we're starting with....
+* Discussing whether to move before 1980 with different data ... Ben suggested there is other data and maybe worth going back since these spatial precisions (e.g., 800 m) may be `false precision' and leading us astray, BUT for now he thinks 40 years of tree growth and these data is good. 
 
 ### 9 April 2025 notes
 * [Notes for this are in issue 9](https://github.com/vvandermeersch/climategrowthshifts/issues/9)
