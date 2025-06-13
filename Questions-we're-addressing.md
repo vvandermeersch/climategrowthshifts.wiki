@@ -1,6 +1,10 @@
-* How does climate affect tree growth (and maybe: has this changed in recent years) across PNW (and beyond maybe)?
+## Big questions
 * How does climate affect tree growth across MORA?
+* How does climate affect tree growth (and maybe: has this changed in recent years) across PNW and beyond maybe?
 
-_Maybe address ..._
-* How does effects of climate compare to neighborhood effects (MORA probably)?
+### Maybe we also address
+* How does effects of climate compare to neighborhood effects (for MORA probably)?
 * Is there evidence for differing climate sensitivity across species ranges?
+
+### Someday ideas
+* Merge FIA pest data with FIA stand data and tree cores from FIA to test how competition versus pests (and climate) affect growth
