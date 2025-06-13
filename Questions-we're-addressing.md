@@ -6,5 +6,5 @@
 * How does effects of climate compare to neighborhood effects (for MORA probably)?
 * Is there evidence for differing climate sensitivity across species ranges?
 
-### Someday ideas
-* Merge FIA pest data with FIA stand data and tree cores from FIA to test how competition versus pests (and climate) affect growth
+## Someday ideas
+* Merge FIA pest data with FIA stand data and tree cores from FIA to test how competition versus pests (and climate) affect growth (Jonathan's requested idea)
