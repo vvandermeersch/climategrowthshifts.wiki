@@ -2,4 +2,6 @@ Just a list of few questions we might want to discuss about while in Seattle:
 - at what point should we be worried about the short-term scale being pushed to at/under 1 year?
 - if we want to add an allometric (size-related) mechanistic relationship, what would be the best way to implement it? (we mentioned two different possibilities in Banff)
 - how do we want to implement different species response to climate? ($\kappa$, $\beta_\text{sm}$...)
-- angiosperms/gymnosperms
+- how do we want to model different sites? Should we include their geographical distances (but knowing that sometimes that is less relevant, for example two sites close together but far apart on an elevation gradient could be pretty different .... we could make a metric of how far apart they are in climate space but that seems hard to make and harder to interpret).
+- Is there any way to tell how much the model is getting its climate responses (e.g., $beta_{gdd}$) from growth responses across space, versus within a single tree?
+- If we want to add a correlation matrix for plant species that spans angiosperms and gymnosperms, how could we do this robustly? 
