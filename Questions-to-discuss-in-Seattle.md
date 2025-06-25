@@ -7,3 +7,4 @@ Just a list of few questions we might want to discuss about while in Seattle:
 - If we want to add a correlation matrix for plant species that spans angiosperms and gymnosperms, how could we do this robustly? 
 - What would be the modeling strategy to test for/implement climate legacy patterns? (if we believe they matter?)
 - How to find changes over time in recent year? _Mike suggested looking at the retrodictive checks ... _
+- Can we decompose long (species) and short (stand) terms? Victor thinks the answer is yes, once we divide out the core lengths. 
