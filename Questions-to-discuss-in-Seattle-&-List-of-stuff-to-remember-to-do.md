@@ -10,6 +10,7 @@ Just a list of few questions we might want to discuss about while in Seattle:
 - Can we decompose long (species) and short (stand) terms? Victor thinks the answer is yes, once we divide out the core lengths. 
 
 Discuss:
+* Core lengths!
 * How do we interpret the short (stand) and long (species) term $\rho$?
 * How to add species phylogeny to the short (stand) and long (species) components?
 * VPD and soil moisture interaction -- how would we model it?
