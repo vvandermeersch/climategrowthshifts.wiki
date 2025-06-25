@@ -1,5 +1,7 @@
+## Questions with answers: 
 Just a list of few questions we might want to discuss about while in Seattle:
-- At what point should we be worried about the short-term scale being pushed to at/under 1 year? _ANSWER: As long as the $\rho$ and $\gamma$ (scale and intensity) are not strongly correlated and $\gamma$ not pushing towards 0 (which would mean you're heading towards white noise._
+- At what point should we be worried about the short-term scale being pushed to at/under 1 year? 
+* ANSWER: As long as the $\rho$ and $\gamma$ (scale and intensity) are not strongly correlated and $\gamma$ not pushing towards 0 (which would mean you're heading towards white noise.
 - If we want to add an allometric (size-related) mechanistic relationship, what would be the best way to implement it? (we mentioned two different possibilities in Banff) _ANSWER: Find the notes on this! But seems like an extra component we may not need right now because the long-term is likely doing this for us._
 - How do we want to implement different species response to climate? ($\kappa$, $\beta_\text{sm}$...)
 - How do we want to model different sites? Should we include their geographical distances (but knowing that sometimes that is less relevant, for example two sites close together but far apart on an elevation gradient could be pretty different .... we could make a metric of how far apart they are in climate space but that seems hard to make and harder to interpret). _ANSWER: This would be a nightmare. If we want some of this general information, the way you should do it is to check whether different stands have the same functional behaviour. _
