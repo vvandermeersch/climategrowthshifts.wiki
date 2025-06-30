@@ -8,3 +8,4 @@ Started by Lizzie as I think we should keep a list somewhere ...
 VPD (so far just random articles that Lizzie found)
 * [Increased atmospheric vapor pressure deficit reduces global vegetation growth](https://www.science.org/doi/10.1126/sciadv.aax1396)
 * [Disentangling the effects of vapor pressure deficit on northern terrestrial vegetation productivity](https://www.science.org/doi/full/10.1126/sciadv.adf3166)
+* See also refs in [issue 31](https://github.com/vvandermeersch/climategrowthshifts/issues/31)
