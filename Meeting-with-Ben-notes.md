@@ -7,7 +7,7 @@ Regarding 2002 bump:
 - seems like it's a large-scale pattern according to stand GPs, usually we believe it's drought on such scale but **could be really interesting to find another large-scale pattern** (e.g. big frost event!)
 
 Regarding $\beta_\text{VPD}$, Angio and Gymno:
-- could be the explanation I wrote in issue (Gymno close stomate before, so stop to grow before Angio)
+- could be the explanation I wrote in issue [#42](https://github.com/vvandermeersch/climategrowthshifts/issues/42) (Gymno close stomate before, so stop to grow before Angio)
 - but could also be that we're sampling Gymno and Angio on different sites, Gymno more dry sites? **Make maps of distribution, and maybe look at sites where both occurs**?
 
 Regarding interactions VPDxSM:
