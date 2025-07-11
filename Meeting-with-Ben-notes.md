@@ -16,7 +16,7 @@ Regarding interactions VPDxSM:
 
 Regarding legacies:
 - IMHO legaciesfrom a physiological point of view should not be positive (positive effect is related to less competition, so it's more a community-level thing that a ecophysiological legacy, e.g. damage) $\rightarrow$ Ben agrees, and adds that ITRDB typically samples more isolated trees, so competition should matter less
-- in the literature, a lot of discussion about cold vs. hot drougts $rightarrow$ today drought are happening a much warmer world, and it would be **super interesting** to see what it implies for legacies
+- in the literature, a lot of discussion about cold vs. hot drougts $\rightarrow$ today drought are happening a much warmer world, and it would be **super interesting** to see what it implies for legacies
 
 Regarding GSL:
 - maybe **try first with higher elevation site**, where we know that snowpack melt has a very strong signal?
