@@ -1,0 +1,2 @@
+- exp. quad. function to model legacies
+- modeling the selection process behind ITRDB data (climate sensitive trees...)
