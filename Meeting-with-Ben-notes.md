@@ -10,7 +10,7 @@ What to do about GSL? (see also [issue](https://github.com/vvandermeersch/climat
 Climatic representativeness (see [also issue 47](https://github.com/vvandermeersch/climategrowthshifts/issues/47))
 - Yes, let's do this!
 - MODIS could be fine
-- Check out[Tree Cover Canopy data](https://data.fs.usda.gov/geodata/rastergateway/treecanopycover/)
+- Check out [Tree Cover Canopy data](https://data.fs.usda.gov/geodata/rastergateway/treecanopycover/)
 - Some downscaled [thing](https://www.nature.com/articles/s41597-024-03671-9)
 
 Other datasets for climate that go before 1980?
