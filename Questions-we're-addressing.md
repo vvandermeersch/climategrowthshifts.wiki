@@ -9,6 +9,16 @@ For the latter (How does climate affect tree growth across PNW and beyond maybe?
 * Forecast from the model (e.g., 10% drier, 10% warmer), what will change? 
 * Maybe also try to forecast the C implications from the model? For example, we could imagine scenarios where we look at how much C is gained if the world just warms versus how much is gained versus warmth, drought and more VPD ... we could also maybe pinpoint which tree could lead to the most C loss if it went extinct or such. (We'd need to leverage FIA data or such though to guess at density so this would be harder.)
 
+### Des etapes...
+_Also known as separate papers_
+
+1. How do tree rings respond to climate? How does this vary across species ($\rho, \kappa$ and climate responses)? Forecast from this basic shifts in climate (+1 C and -10 % soil moisture etc.) and see which species is affected the most ... and try to extrapolate this to carbon, sort of (attention!).
+2. Build a growth climate niche from the model and add traits to predict
+3. Changes over time (2010 etc.) ... solve divergence problem while we're at 
+4. Legacies!
+
+2-4 are see how it goes based on etape 1! Lizzie is excited by legacies sooner. 
+
 ### Maybe we also address
 * How does effects of climate compare to neighborhood effects (for MORA probably)?
 * Is there evidence for differing climate sensitivity across species ranges?
