@@ -1,3 +1,26 @@
+### 7 August 2025 (Victor, Lizzie, and Ben!)
+
+What to do about GSL? (see also [issue](https://github.com/vvandermeersch/climategrowthshifts/issues/29))
+- Lizzie suggested we just drop all those annoying Mediterranean and desert southwest climates (not a great idea)
+- Maybe stick with annual GDD and summer soil moisture if we cannot find better soon, they's okay large-scale integrators perhaps for this spatial scale?
+- See [St George and Ault paper](https://www.sciencedirect.com/science/article/pii/S0277379114000146)
+- Exploratory analysis? 
+- Maybe work on this with flux data instead, see [Ameriflux data](https://journals.ametsoc.org/view/journals/hydr/20/6/jhm-d-18-0154_1.xml) and [X-Base](https://egusphere.copernicus.org/preprints/2024/egusphere-2024-165/)
+
+Climatic representativeness (see [also issue 47](https://github.com/vvandermeersch/climategrowthshifts/issues/47))
+- Yes, let's do this!
+- MODIS could be fine
+- Check out[Tree Cover Canopy data](https://data.fs.usda.gov/geodata/rastergateway/treecanopycover/)
+- Some downscaled [thing](https://www.nature.com/articles/s41597-024-03671-9)
+
+Other datasets for climate that go before 1980?
+- I suggested [ClimateNA](https://climatena.ca/) which is PRISM based
+- Anything recommended [https://climatetoolbox.org/data](https://climatetoolbox.org/data) should be good, including GridMet (and even CRU and GPCC) 
+
+Other precip variables to try instead of soil moisture?
+- winter precip
+- summer soil moisture at different depths, so try 0-1 m and 0-2 m; these should integrate spring precip so try these before expanding the window
+
 ### 11 July 2025 (Victor's incomplete notes, Lizzie not here)
 Regarding 2002 bump: 
 - US drought monitor
