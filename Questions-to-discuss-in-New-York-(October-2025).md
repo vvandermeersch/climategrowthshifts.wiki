@@ -1,7 +1,7 @@
 Mike 
 * Can we separate out predictive power of GPs versus climate predictors? (see also issue 48)
 * Variation not captured by climate variables [see this issue](https://github.com/vvandermeersch/climategrowthshifts/issues/40)
-* HMM for seeds plus GP of tree rings, mais non? Pourquoi pas? Do we need a resource link?
+* HMM for seeds plus GP of tree rings, mais non? Pourquoi pas? Do we need a resource link (latent variable related to tree ring growth and/or growth since last transition for that tree)?
 
 Ben
 * Can we solve the divergence problem now?
