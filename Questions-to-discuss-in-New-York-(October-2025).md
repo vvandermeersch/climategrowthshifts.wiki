@@ -1,5 +1,5 @@
 Mike 
-* Can we separate out predictive power of GPs versus climate predictors? (see also #48)
+* Can we separate out predictive power of GPs versus climate predictors? (see also #48, #62 "How do species-level effects compare to stand-level effects? We would like to compare two possible extreme realities: one where all species at a site (and surrounding sites) are doing poorly or actually certain species are doing well across space?")
 * And we can separate out the two GPs? (see also [#23](https://github.com/vvandermeersch/climategrowthshifts/issues/23))
 * Variation not captured by climate variables [see this issue](https://github.com/vvandermeersch/climategrowthshifts/issues/40)
 * How to make predictions with GPs? We're thinking of +drought -moisture +GDD. Should we do it on new fake stands? Or use the same stands? etc.
