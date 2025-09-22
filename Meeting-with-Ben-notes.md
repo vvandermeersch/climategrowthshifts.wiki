@@ -1,3 +1,30 @@
+### 22 September 2025 (Victor, Lizzie, and Ben!)
+
+Incomplete notes that Lizzie tossed together after.
+
+We discussed some multi-species and other approaches
+* See [Multi-species approach strengthens the reliability of dendroclimatic reconstructions in monsoonal Northeast China](https://link.springer.com/article/10.1007/s10584-022-03328-9)
+* [The influence of decision-making in tree ring-based climate reconstructions](https://www.nature.com/articles/s41467-021-23627-6)
+* [Approaching a thermal tipping point in the Eurasian boreal forest at its southern margin](https://www.nature.com/articles/s43247-023-00910-6#Sec9)
+* [Using Tree Rings to Predict the Response of Tree Growth to Climate Change in the Continental United States during the Twenty-First Century](https://journals.ametsoc.org/view/journals/eint/14/19/2010ei362.1.xml)
+* [Temperature as a potent driver of regional forest drought stress and tree mortality](https://www.nature.com/articles/nclimate1693)
+
+Possible future projections (though Ben can also look around later, once we agree on model and if we need VPD etc.)
+* [LOCA](https://loca.ucsd.edu/loca-version-2-for-north-america-ca-jan-2023/) and paper [Future Increases in North American Extreme Precipitation in CMIP6 Downscaled with LOCA
+](https://journals.ametsoc.org/view/journals/hydr/24/5/JHM-D-22-0194.1.xml) and [Loca!](https://www.youtube.com/watch?v=XAhTt60W7qo)
+* [NEX](https://www.nccs.nasa.gov/services/data-collections/land-based-products/nex-gddp-cmip6) -- user version 2!
+
+Ben is totally excited to extend to carbon, "it's the carbon that matters" -- yeah!
+
+Questions we could ask:
+* Differential response to VPD and SM (Ben suggested, but goes with our interaction model)
+* Where do tree grow more or less over last decades?
+* Think about uncertainty stuff (snore)
+
+After the meeting ...
+* Victor and Lizzie came up with a bunch of to-do items
+* Check the literature, especially stuff by Evans and also by Williams
+
 ### 7 August 2025 (Victor, Lizzie, and Ben!)
 
 What to do about GSL? (see also [issue](https://github.com/vvandermeersch/climategrowthshifts/issues/29))
