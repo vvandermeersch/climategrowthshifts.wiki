@@ -8,5 +8,5 @@ Jotting down some ideas!
 | [Growth niche and functional traits 🌎](https://github.com/vvandermeersch/climategrowthshifts/milestone/4) | Are climate change impacts different across the functional trait space? Are some traits consistently associated with lower sensitivity to climate? |            -         | 
 
 Outside current milestones:
-- growth-mortality associations: are growth reductions associated with increased mortality?
+- growth-mortality associations: are growth reductions associated with increased mortality? (we would need mortality data! Next meta-analysis?)
 
