@@ -8,7 +8,7 @@ Jotting down some ideas!
 | [Growth niche and functional traits 🌎](https://github.com/vvandermeersch/climategrowthshifts/milestone/4) | Are climate change impacts different across the functional trait space? Are some traits consistently associated with lower sensitivity to climate? |            -         | 
 
 **Major challenge:**
-How to articulate well spatial inference between milestones?
+How to articulate well spatial inference between milestones?  
 Example: mitigation of carbon capture, maybe some species are not doing too bad, or not everywhere = more growth and carbon assimilation  in part of their current range... Wait is this still multi-species carbon assessment or is still already growth niche milestone?
 
 **Outside current milestones:**
