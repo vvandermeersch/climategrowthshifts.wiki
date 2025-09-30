@@ -4,7 +4,7 @@ Jotting down some ideas!
 | Milestone | Question | Previous literature |
 |-----------|----------|---------------------|
 |  [Multi-species assesment](https://github.com/vvandermeersch/climategrowthshifts/milestone/2) | Do we see evidence for major impacts of climate change on tree growth and multi-decadal capture of carbon, since 1980s? What species seem the most disrupted, and how it can reshift species-specific contribution to carbon cycle in the coming decades? (Multi-species mitigation or global disruption?) |                     |
-| [Growth niche and functional traits 🌎](https://github.com/vvandermeersch/climategrowthshifts/milestone/4) | Are the different species in the same forest/area all impacted by climate change the same way? And so, within the current pool of local species, is climate change favoring some species? Or are they all f*****? Do we see a shift of the growth niche?  |            -         | 
+| [Growth niche and functional traits 🌎](https://github.com/vvandermeersch/climategrowthshifts/milestone/4) | Do we observe a coherent shift in growth niche across species (like northward)? And so, are the different species in the same forest/area all impacted by climate change the same way? Or, within the current pool of local species, is climate change favoring some species? Or are they all f*****? |            -         | 
 | [Growth niche and functional traits 🌎](https://github.com/vvandermeersch/climategrowthshifts/milestone/4) | Are climate change impacts different across the functional trait space? Are some traits consistently associated with lower sensitivity to climate? |            -         | 
 
 Outside current milestones:
