@@ -4,6 +4,7 @@ Mike
 * (If we could separate them ...) Could we estimate how different a single species' response is in different locations? 
 * Variation not captured by climate variables [see this issue](https://github.com/vvandermeersch/climategrowthshifts/issues/40)
 * How to make predictions with GPs? We're thinking of +drought -moisture +GDD. Should we do it on new fake stands? Or use the same stands? etc.
+* The model captures climate responses due to year to year variation within individuals only? Or does it capture responses due to year to year variation within individuals and also across space? 
 * Relatedly, how should we feel about extrapolating our linear climate models? (Err, Lizzie is adding this the day after a meeting with Ben and Victor and I think I have not captured exactly what we wanted....)
 * How to speed up since 1900s model (#60, chain parallelization)?
 * Add a third GP (for allometry ... so our original length scale)
