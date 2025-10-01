@@ -8,3 +8,4 @@
 
 To read (or skim):
 - [On linking interannual tree ring variability with observations of whole-forest CO2 flux](https://doi.org/10.1111/j.1365-2486.2006.01179.x)
+- [Distal to proximal: a continuum of drivers shaping tree growth and carbon partitioning](https://doi.org/10.1111/nph.70516)
