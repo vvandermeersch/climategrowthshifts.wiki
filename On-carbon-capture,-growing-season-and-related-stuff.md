@@ -5,3 +5,6 @@
 - so, where is the extra carbon fixed during years with warm spring? could potentially be allocated to more-carbon dense wood (e.g. improved cell thickening, or higher ratio late-wood/early-wood), but unlikely
 - maybe extra carbon goes to enhanced respiration, NSC, foliage, roots? Anyway, these have generally **shorter residence times** than woody growth
 - but potentially it could still increase the "biophysical potential for annual tree growth" (like if you improve your root system, and thus get more nutrients, you may retrieve limitations on woody growth?)
+
+To read (or skim):
+- [On linking interannual tree ring variability with observations of whole-forest CO2 flux](https://doi.org/10.1111/j.1365-2486.2006.01179.x)
