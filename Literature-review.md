@@ -3,7 +3,7 @@ Started by Lizzie as I think we should keep a list somewhere ...
 * I found this blog series linked from some other blog: [Severe analytical problems in dendroclimatology, part fifteen](https://ecologicallyoriented.wordpress.com/2018/08/06/severe-analytical-problems-in-dendroclimatology-part-fifteen/) ... while we are not following exactly their methods, the use of simulated data to outline the problem and their description seems helpful
 * From issue #18: A colleague recommended [this paper about the ITRDB](https://onlinelibrary.wiley.com/doi/full/10.1111/jbi.13488). Devina provides a nice review of the paper in that issue. 
 * Ben recommended: [Temperature as a potent driver of regional forest drought stress and tree mortality](https://www.nature.com/articles/nclimate1693)
-* Current methods for allometry include the one used by Schofield et al. 2016 and also: [Melvin, T. M., and Briffa, K. R. (2008), “A ‘Signal-Free’ Approach to Dendro- climatic Standardisation,” Dendrochronologia, 26, 71–86.](https://www.sciencedirect.com/science/article/pii/S1125786508000374?casa_token=0ejvNUacRSkAAAAA:BUmelZxX9JNm0PGvSy5_qpGH42qKF7sKhgERET_Vk_G9FGv5vZHTqVvIuwTYctXi9PnGhzjCabw)
+* Current methods for allometry include the one used by Schofield et al. 2016 and also: [Melvin, T. M., and Briffa, K. R. (2008), “A ‘Signal-Free’ Approach to Dendro- climatic Standardisation,” Dendrochronologia, 26, 71–86.](https://www.sciencedirect.com/science/article/pii/S1125786508000374)
 
 VPD (so far just random articles that Lizzie found)
 * [Increased atmospheric vapor pressure deficit reduces global vegetation growth](https://www.science.org/doi/10.1126/sciadv.aax1396)
@@ -12,8 +12,11 @@ VPD (so far just random articles that Lizzie found)
 
 Multi-species approaches
 * [Girardin et al. 2025: Spatially detailed tree-ring analysis exposes widespread forest growth decline throughout Canada](https://cdnsciencepub.com/doi/abs/10.1139/cjfr-2025-0146)
+* 6 most abundant species used in [Warming-induced tree growth may help offset increasing disturbance across the Canadian boreal forest](https://www.pnas.org/doi/abs/10.1073/pnas.2212780120) this paper contradicts Giradin et al. 2025 (but they do not cite it)? 
 * From Ben: [Multi-species approach strengthens the reliability of dendroclimatic reconstructions in monsoonal Northeast China](https://link.springer.com/article/10.1007/s10584-022-03328-9)
 * I assume there is a multi-species angle here: [Clark et al. 2016: The impacts of increasing drought on forest dynamics, structure, and biodiversity in the United States](https://onlinelibrary.wiley.com/doi/10.1111/gcb.13160)
+* Traits and drought responses for 65 species using RWI: [Wood density and hydraulic traits influence species’ growth response to drought across biomes](https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.16123)
+* [Alexander et al. 2019: The potential to strengthen temperature reconstructions in ecoregions with limited tree line using a multispecies approach](https://www.cambridge.org/core/journals/quaternary-research/article/abs/potential-to-strengthen-temperature-reconstructions-in-ecoregions-with-limited-tree-line-using-a-multispecies-approach/47BF8B7D2ACDF03DD4002889784819E8)
 
 Worried about overestimating the climate response?
 * [Evans et al. 2018: Sampling bias overestimates climate change impacts on forest growth in the southwestern United States](https://www.nature.com/articles/s41467-018-07800-y) ... if you look at Figure 3a I think the relative positions of the species are consistent across FIA and ITRDB though. 
@@ -25,3 +28,7 @@ Miscellaneous:
 * From Ben: [Using Tree Rings to Predict the Response of Tree Growth to Climate Change in the Continental United States during the Twenty-First Century](https://journals.ametsoc.org/view/journals/eint/14/19/2010ei362.1.xml)
 * From Ben: [Temperature as a potent driver of regional forest drought stress and tree mortality](https://www.nature.com/articles/nclimate1693)
 * From Ben: [St George and Ault paper](https://www.sciencedirect.com/science/article/pii/S0277379114000146) -- in addition to other good stuff in a small package, this paper mentions the need for Bayesian hierarchical models and process-based models to directly model the physical responses. 
+* [Griffin & Anchukaitis 2014: How unusual is the 2012–2014 California drought?](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2014GL062433)
+
+Legacies:
+* [Vegetation growth responses to climate change: A cross-scale analysis of biological memory and time lags using tree ring and satellite data](https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.17441)
