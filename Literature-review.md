@@ -13,6 +13,7 @@ VPD (so far just random articles that Lizzie found)
 Multi-species approaches
 * [Girardin et al. 2025: Spatially detailed tree-ring analysis exposes widespread forest growth decline throughout Canada](https://cdnsciencepub.com/doi/abs/10.1139/cjfr-2025-0146)
 * From Ben: [Multi-species approach strengthens the reliability of dendroclimatic reconstructions in monsoonal Northeast China](https://link.springer.com/article/10.1007/s10584-022-03328-9)
+* I assume there is a multi-species angle here: [Clark et al. 2016: The impacts of increasing drought on forest dynamics, structure, and biodiversity in the United States](https://onlinelibrary.wiley.com/doi/10.1111/gcb.13160)
 
 Worried about overestimating the climate response?
 * [Evans et al. 2018: Sampling bias overestimates climate change impacts on forest growth in the southwestern United States](https://www.nature.com/articles/s41467-018-07800-y) ... if you look at Figure 3a I think the relative positions of the species are consistent across FIA and ITRDB though. 
