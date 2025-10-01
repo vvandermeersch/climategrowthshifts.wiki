@@ -9,3 +9,18 @@ VPD (so far just random articles that Lizzie found)
 * [Increased atmospheric vapor pressure deficit reduces global vegetation growth](https://www.science.org/doi/10.1126/sciadv.aax1396)
 * [Disentangling the effects of vapor pressure deficit on northern terrestrial vegetation productivity](https://www.science.org/doi/full/10.1126/sciadv.adf3166)
 * See also refs in [issue 31](https://github.com/vvandermeersch/climategrowthshifts/issues/31)
+
+Multi-species approaches
+* [Girardin et al. 2025: Spatially detailed tree-ring analysis exposes widespread forest growth decline throughout Canada](https://cdnsciencepub.com/doi/abs/10.1139/cjfr-2025-0146)
+* From Ben: [Multi-species approach strengthens the reliability of dendroclimatic reconstructions in monsoonal Northeast China](https://link.springer.com/article/10.1007/s10584-022-03328-9)
+
+Worried about overestimating the climate response?
+* [Evans et al. 2018: Sampling bias overestimates climate change impacts on forest growth in the southwestern United States](https://www.nature.com/articles/s41467-018-07800-y) ... if you look at Figure 3a I think the relative positions of the species are consistent across FIA and ITRDB though. 
+
+Miscellaneous:
+* [Evans et al. 2024: Tree rings reveal the transient risk of extinction hidden inside climate envelope forecasts](https://www.pnas.org/doi/abs/10.1073/pnas.2315700121)
+* From Ben: [The influence of decision-making in tree ring-based climate reconstructions](https://www.nature.com/articles/s41467-021-23627-6)
+* From Ben: [Approaching a thermal tipping point in the Eurasian boreal forest at its southern margin](https://www.nature.com/articles/s43247-023-00910-6#Sec9)
+* From Ben: [Using Tree Rings to Predict the Response of Tree Growth to Climate Change in the Continental United States during the Twenty-First Century](https://journals.ametsoc.org/view/journals/eint/14/19/2010ei362.1.xml)
+* From Ben: [Temperature as a potent driver of regional forest drought stress and tree mortality](https://www.nature.com/articles/nclimate1693)
+* From Ben: [St George and Ault paper](https://www.sciencedirect.com/science/article/pii/S0277379114000146)
