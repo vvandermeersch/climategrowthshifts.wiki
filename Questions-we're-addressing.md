@@ -1,8 +1,9 @@
 ## Big questions
-* How does climate affect tree growth across MORA? (Victor suggests! Compare pre-1980 and post-1980.)
 * How does climate affect tree growth (and maybe: has this changed in recent years) across PNW and beyond maybe?
 
-For the latter (How does climate affect tree growth across PNW and beyond maybe?)
+
+For: How does climate affect tree growth across PNW and beyond maybe?
+* Effect of longer GSL vs warmer?
 * Look for shift over time (after 2010)? Probably subset down to the few species where you have a lot of later data and/or focus on MORA. 
 * Look at species variation in climate responses (and short and long-term responses?) and what predicts it? For example, range distribution (climate etc.), phylogeny, some simple traits (wood stuff, roots, height, generation time). Does length scale for long-term contribution make sense for the traits? 
 * What explains more variation? Species attributes in the model or climate responses (by species)? As in: do species responses climate to tell most of the story? (It would be interesting also to see if traits correlate more with species response to climate or GPs of species, if we could get species GPs.)
@@ -26,3 +27,6 @@ _Also known as separate papers_
 
 ## Someday ideas
 * Merge FIA pest data with FIA stand data and tree cores from FIA to test how competition versus pests (and climate) affect growth (Jonathan's requested idea)
+
+## MORA-specific
+* How does climate affect tree growth across MORA? (Victor suggests! Compare pre-1980 and post-1980.)
