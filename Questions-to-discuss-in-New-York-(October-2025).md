@@ -9,8 +9,9 @@ Mike
 * How to speed up since 1900s model (#60, chain parallelization)?
 * Add a third GP (for allometry ... so our original length scale)
 * Let's think about drought legacy effects ([like here, but better?](https://github.com/vvandermeersch/climategrowthshifts/issues/41))
+* Can we look at effects in different decades and say anything? (Such as: responses in 2000-2025 were much greater than in 1980-2000)
 
-I moved some [HMM questions](https://github.com/temporalecologylab/seedsarentreal/wiki/Questions-to-discuss-in-October-2025)
+Lizzie moved some [HMM questions](https://github.com/temporalecologylab/seedsarentreal/wiki/Questions-to-discuss-in-October-2025)
 
 Ben
 * Can we solve the divergence problem now?
