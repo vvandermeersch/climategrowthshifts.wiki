@@ -24,4 +24,4 @@ Miscellaneous:
 * From Ben: [Approaching a thermal tipping point in the Eurasian boreal forest at its southern margin](https://www.nature.com/articles/s43247-023-00910-6#Sec9)
 * From Ben: [Using Tree Rings to Predict the Response of Tree Growth to Climate Change in the Continental United States during the Twenty-First Century](https://journals.ametsoc.org/view/journals/eint/14/19/2010ei362.1.xml)
 * From Ben: [Temperature as a potent driver of regional forest drought stress and tree mortality](https://www.nature.com/articles/nclimate1693)
-* From Ben: [St George and Ault paper](https://www.sciencedirect.com/science/article/pii/S0277379114000146)
+* From Ben: [St George and Ault paper](https://www.sciencedirect.com/science/article/pii/S0277379114000146) -- in addition to other good stuff in a small package, this paper mentions the need for Bayesian hierarchical models and process-based models to directly model the physical responses. 
