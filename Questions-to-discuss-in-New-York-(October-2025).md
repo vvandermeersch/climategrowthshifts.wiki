@@ -5,10 +5,10 @@ Mike
 * How to make predictions with GPs? We're thinking of +drought -moisture +GDD. Should we do it on new fake stands? Or use the same stands? etc.
 * Relatedly, how should we feel about extrapolating our linear climate models? (Err, Lizzie is adding this the day after a meeting with Ben and Victor and I think I have not captured exactly what we wanted....)
 * How to speed up since 1900s model (#60, chain parallelization)?
-* HMM for seeds plus GP of tree rings, mais non? Pourquoi pas? Do we need a resource link (latent variable related to tree ring growth and/or growth since last transition for that tree)?
-* HMM for seed masting: What transitions should we expect from a heuristic model: $seeds_{t} \sim seeds_{t-1}$
 * Add a third GP (for allometry ... so our original length scale)
 * Let's think about drought legacy effects ([like here, but better?](https://github.com/vvandermeersch/climategrowthshifts/issues/41))
+
+I moved some [HMM questions](https://github.com/temporalecologylab/seedsarentreal/wiki/Questions-to-discuss-in-October-2025)
 
 Ben
 * Can we solve the divergence problem now?
