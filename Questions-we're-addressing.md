@@ -1,8 +1,9 @@
 ## Overarching question
-* How does climate affect tree growth (and maybe: has this changed in recent years) across PNW and beyond maybe?
+* How does climate affect tree growth (and maybe: has this changed in recent years) across western North America (minus Canada mostly) and beyond maybe?
 
 ### Related questions 
 * Effect of longer GSL vs warmer?
+* How do VPD and soil moisture interact to affect tree growth? 
 * Look for shift over time (after 2010)? Probably subset down to the few species where you have a lot of later data and/or focus on MORA. 
 * Look at species variation in climate responses (and short and long-term responses?) and what predicts it? For example, range distribution (climate etc.), phylogeny, some simple traits (wood stuff, roots, height, generation time). Does length scale for long-term contribution make sense for the traits? 
 * What explains more variation? Species attributes in the model or climate responses (by species)? As in: do species responses climate to tell most of the story? (It would be interesting also to see if traits correlate more with species response to climate or GPs of species, if we could get species GPs.)
