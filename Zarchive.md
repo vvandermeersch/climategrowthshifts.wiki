@@ -1,3 +1,7 @@
+A place to put notes from old pages. 
+
+## Seattle planning 2025
+
 Local options
 * Korean Tofu House
 * Ugly Mug
