@@ -1,7 +1,7 @@
 ### 7 October 2025 (Victor, Lizzie, and Ben!)
 
 * Look at GP for a stand (click [here to be SAD](https://github.com/vvandermeersch/climategrowthshifts/issues/64) :disappointed_relieved:), see how poorly (our) climate predicts declines, discuss! Any other metrics? 
-* What are his predictions for soil moisture x VPD? 
+* What are his predictions for soil moisture x VPD? See some food for thought [here](https://github.com/vvandermeersch/climategrowthshifts/issues/66)
 * If time allows: Has anyone looked at climate responses across trees across US West from tree rings? If not, why not? 
 
 ### 22 September 2025 (Victor, Lizzie, and Ben!)
