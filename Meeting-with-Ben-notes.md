@@ -1,3 +1,9 @@
+### 7 October 2025 (Victor, Lizzie, and Ben!)
+
+* Look at GP for a stand, see how poorly climate predicts declines, discuss! Any other metrics? 
+* What are his predictions for soil moisture x VPD? 
+* If time allows: Has anyone looked at climate responses across trees across US West from tree rings? If not, why not? 
+
 ### 22 September 2025 (Victor, Lizzie, and Ben!)
 
 Incomplete notes that Lizzie tossed together after.
