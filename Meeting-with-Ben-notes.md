@@ -1,8 +1,15 @@
 ### 7 October 2025 (Victor, Lizzie, and Ben!)
-
+Discussion points:
 * Look at GP for a stand (click [here to be SAD](https://github.com/vvandermeersch/climategrowthshifts/issues/64) :disappointed_relieved:), see how poorly (our) climate predicts declines, discuss! Any other metrics? 
 * What are his predictions for soil moisture x VPD? See some food for thought [here](https://github.com/vvandermeersch/climategrowthshifts/issues/66)
 * If time allows: Has anyone looked at climate responses across trees across US West from tree rings? If not, why not? 
+
+Notes after our discussion
+* Discussion of first point is in [issue 64](https://github.com/vvandermeersch/climategrowthshifts/issues/64)
+* See notes [on VPD and SM interaction](https://github.com/vvandermeersch/climategrowthshifts/issues/66)
+* We also discussed looking at shrinkage in our climatic betas (new issue #69)
+
+_Best quote from the meeting, "a lot of ecologists, like, hate tree rings."_
 
 ### 22 September 2025 (Victor, Lizzie, and Ben!)
 
