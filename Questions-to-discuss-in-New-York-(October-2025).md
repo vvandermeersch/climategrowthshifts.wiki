@@ -62,6 +62,10 @@ A few bits:
 * Maybe it's non-linear climate responses that show up, maybe it's the species-level GP changing ... 
 * Whatever is wrong, you should most likely add it to the short-term models also, but if it's a shift in the predictors (you're in a different linear phase) then that could be okay.
 
+## On the fence about adding a non-linearity?
+* A model is more sensitive to adding in the non-linearity (e.g., a quadratic in response to climate) than just looking for non-linearity in a retrodictive check.
+* Basically, when in doubt, add in the non-linearity and look at the posterior for the parameter. 
+
 ## Notes before the meeting with Ben 
 * Is there an interesting VPD x SM angle?
 * Can we solve the divergence problem now?
