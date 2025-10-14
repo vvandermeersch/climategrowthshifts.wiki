@@ -66,6 +66,11 @@ A few bits:
 * A model is more sensitive to adding in the non-linearity (e.g., a quadratic in response to climate) than just looking for non-linearity in a retrodictive check.
 * Basically, when in doubt, add in the non-linearity and look at the posterior for the parameter. 
 
+## Wrapping up questions
+> Can we look at effects in different decades and say anything? (Such as: responses in 2000-2025 were much greater than in 1980-2000)
+
+Mike says, 'it's no a good idea' because everything is coupled.
+
 ## Notes before the meeting with Ben 
 * Is there an interesting VPD x SM angle?
 * Can we solve the divergence problem now?
