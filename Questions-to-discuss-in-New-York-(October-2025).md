@@ -69,7 +69,9 @@ A few bits:
 ## Wrapping up questions
 > Can we look at effects in different decades and say anything? (Such as: responses in 2000-2025 were much greater than in 1980-2000)
 
-Mike says, 'it's no a good idea' because everything is coupled.
+Mike says, sure, of course. 
+
+(But 'it's no a good idea' he said to divide up the data and fit the model, because everything is coupled. But I never meant to suggest that!)
 
 ## Notes before the meeting with Ben 
 * Is there an interesting VPD x SM angle?
