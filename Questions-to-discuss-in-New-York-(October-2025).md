@@ -35,7 +35,7 @@ A few bits:
 * For this move the stand-level GP priors to 1-10 years. 
 * Do the shock model first, then if you see nearby stands doing similar shocks, then maybe you can figure out a covariate to put them together (but I doubt it). 
 
-## Thinking about separating out parts of the model 
+### Thinking about separating out parts of the model 
 > We would like to compare two possible extreme realities: one where all species at a site (and surrounding sites) are doing poorly or actually certain species are doing well across space?
 * ... if we mean all the species at one site are doing poorly for a few years, then only the stand-level GP can accommodate that. 
 * Seems like we need to use hypotheticals (counterfactuals) to figure out the 'contributions' -- because climate and stand GP vary by stand, you would to work with these together -- you cannot isolate stand-level GP from climate variables. 
@@ -47,7 +47,7 @@ A few bits:
 * Consider changing the stand-level GP to be a baseline with the stand-level GP being deviations from the baseline ... right now we have common hyperparameters and simulate new GPs for each stand, an alternative model is (more aligned with a regular hierarchical model) where you can have fixed hyperparameters, you have a baseline GP for all stands and each stand has a correction (or offset). This will couple the functional behaviour but you have to answer all the annoying questions to answer to do this. 
 * For the above, we could look at our stand-level GPs and see if there is commonalities worth trying to capture. The model we have now is more flexible, so maybe that is what we want (says Lizzie).
 
-## Climate signal in the model?
+### Climate signal in the model?
 
 > The model captures climate responses due to year to year variation within individuals only? Or does it capture responses due to year to year variation within individuals and also across space? 
 
@@ -56,17 +56,17 @@ A few bits:
 * The stand contribution is always relative to how each individual tree is growing. If you really wanted to say this, you could imagine maybe making a tree grow a lot more versus moving it to a new stand ... the hypotheticals are sort of uncomfortable which is probably a sign. 
 * beta $\times$ soil moisture is time-dependent component of the model, just like the GPs. If the time-series for the soil moisture is a 5 year slow change, then the stand-GP may pick it up -- they both are consistent with the data and you should see it in the posteriors. 
 
-## We need speed!
+### We need speed!
 * See [ratings case study](https://betanalpha.github.io/assets/chapters_html/ratings.html) to check geometry vs model evaluation as issue (if it is the model evaluation, then you invest in parallelization etc.; otherwise you work on making the geometry better).
 * Fit recent data by itself versus old data by itself to see if you can help diagnose the problem. If they only get worse when you add them together then the model must be missing some changes the model needs to have added in.
 * Maybe it's non-linear climate responses that show up, maybe it's the species-level GP changing ... 
 * Whatever is wrong, you should most likely add it to the short-term models also, but if it's a shift in the predictors (you're in a different linear phase) then that could be okay.
 
-## On the fence about adding a non-linearity?
+### On the fence about adding a non-linearity?
 * A model is more sensitive to adding in the non-linearity (e.g., a quadratic in response to climate) than just looking for non-linearity in a retrodictive check.
 * Basically, when in doubt, add in the non-linearity and look at the posterior for the parameter. 
 
-## Wrapping up questions
+### Wrapping up questions
 > Can we look at effects in different decades and say anything? (Such as: responses in 2000-2025 were much greater than in 1980-2000)
 
 Mike says, sure, of course. 
