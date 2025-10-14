@@ -57,6 +57,7 @@ A few bits:
 
 ## We need speed!
 * See [ratings case study](https://betanalpha.github.io/assets/chapters_html/ratings.html) to check geometry vs model evaluation as issue (if it is the model evaluation, then you invest in parallelization etc.; otherwise you work on making the geometry better).
+* Fit recent data by itself versus old data by itself to see if you can help diagnose the problem. 
 
 ## Notes before the meeting with Ben 
 * Is there an interesting VPD x SM angle?
