@@ -17,6 +17,7 @@
 Lizzie moved some [HMM questions](https://github.com/temporalecologylab/seedsarentreal/wiki/Questions-to-discuss-in-October-2025)
 
 ## Notes from meeting with Mike (14 October 2025)
+_The world does not decompose into independent parts! It's all convoluted._
 
 We have ...
 * Hierarchical GP for each stand (each stand is a draw from rho and gamma), and each stand is scaled by a species-specific $\kappa$
