@@ -52,6 +52,7 @@ A few bits:
 
 * It captures variation in response to climate within individuals and across stands and how species grow .... We are modeling how individual trees grow, and how that growth changes with different climate predictors and stand-specific and we are also considering how similar trees within the same species grow. 
 * You can separate out stand-level variation due proportional change, but the individual-tree level variation is there too. 
+* The stand contribution is always relative to how each individual tree is growing. If you really wanted to say this, you could imagine maybe making a tree grow a lot more versus moving it to a new stand ... the hypotheticals are sort of uncomfortable which is probably a sign. 
 
 ## Notes before the meeting with Ben 
 * Is there an interesting VPD x SM angle?
