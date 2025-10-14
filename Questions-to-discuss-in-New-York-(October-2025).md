@@ -43,6 +43,7 @@ A few bits:
 * Would it be useful to build a model without stand-level GPs and shocks to show that they are not sucking up climate variation? No. Would be more useful to trust the model is soaking up variation as the model defines them and develop hypotheticals to understand the model. 
 * Some times you can think of REASONABLE hypotheticals where you end up setting parameters to zero, but they have to make sense. 
 * Read the [new case study](https://betanalpha.github.io/assets/chapters_html/fertility.html#model-3)
+* Consider changing the stand-level GP to be a baseline with the stand-level GP being deviations from the baseline ... right now we have common hyperparameters and simulate new GPs for each stand, an alternative model is (more aligned with a regular hierarchical model) where you can have fixed hyperparameters, you have a baseline GP for all stands and each stand has a correction (or offset). This will couple the functional behaviour but you have to answer all the annoying questions to answer to do this. 
 
 ## Notes before the meeting with Ben 
 * Is there an interesting VPD x SM angle?
