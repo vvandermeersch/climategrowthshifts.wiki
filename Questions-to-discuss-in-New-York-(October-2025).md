@@ -70,6 +70,7 @@ A few bits:
 > Can we look at effects in different decades and say anything? (Such as: responses in 2000-2025 were much greater than in 1980-2000)
 
 Mike says, sure, of course. 
+* But frame this as a population summary (see also the [epidemiology case study again](https://betanalpha.github.io/assets/chapters_html/fertility.html)): you can look at a reconstructed tree, and you want to aggregate across time. You have an inferred tree width of every year, construct a histogram of a tree width across years, then represent the distribution of histograms. Now, you want to look at multiple trees ... take all the widths of all trees for that species for that stand, get a histogram for each MCMC sample, then summarize that. 
 
 (But 'it's no a good idea' he said to divide up the data and fit the model, because everything is coupled. But I never meant to suggest that!)
 
