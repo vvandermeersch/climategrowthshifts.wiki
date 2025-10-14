@@ -22,11 +22,27 @@ We have ...
 * Hierarchical GP for each stand (each stand is a draw from rho and gamma), and each stand is scaled by a species-specific $\kappa$
 * GP for each species 
 * Principled centering (meaning we have a baseline we center around)
+
+A few bits:
 * Negative slopes for betas means the growth is less than the baseline behaviour of the GP (for that species) 
 * The model cannot currently compensate for species that grow faster than other species, exactly. So the GP has to soak it up, or the climate covariates. We could add a species-level baseline for the model to estimate. (We could visualize this possibility in some of the stand-level plots.)
 * We should think about the model as relative (proportional) behaviours (not absolute behaviours). For example, if the gamma on GP is log(2) larger than a beta, than the multiplicative change is twice as large. 
-* The GP encodes rigidity in the functional behaviour. To capture kinks it needs to go down to a short-length scale. This is called 'ringing.' Our GPs for the stand look like shocks. For these, you do not want to use a GP because what happens one year is not predictive the next year. A better model for that would be to do a two-level latent mixture model, as see in [Mike's sparsity chapter](https://betanalpha.github.io/assets/case_studies/modeling_sparsity.html)
 
+### Shock model! 
+* The GP encodes rigidity in the functional behaviour. To capture kinks it needs to go down to a short-length scale. This is called 'ringing.' Our GPs for the stand look like shocks. For these, you do not want to use a GP because what happens one year is not predictive the next year. A better model for that would be to do a two-level latent mixture model, as see in [Mike's sparsity chapter](https://betanalpha.github.io/assets/case_studies/modeling_sparsity.html). Each year is predicted in the model and pushes most years to zero effect. 
+* This would not help us pick up legacy effects, but you could think about adding an HMM to the shock model to make the shocks related to one another and learn the relationships. (But no one has tried this, 'it would be wild' says Mike.) States would be basically depressed growth versus staying depressed growth. Mike says: 'It's not going to be productive to worry about this right now.'
+* We could then look at how many shocks you have in each decade etc.
+* For this move the stand-level GP priors to 1-10 years. 
+* Do the shock model first, then if you see nearby stands doing similar shocks, then maybe you can figure out a covariate to put them together (but I doubt it). 
+
+## Thinking about separating out parts of the model 
+* "We would like to compare two possible extreme realities: one where all species at a site (and surrounding sites) are doing poorly or actually certain species are doing well across space?")" -- if we mean all the species at one site are doing poorly for a few years, then only the stand-level GP can accommodate that. 
+* Seems like we need to use hypotheticals (counterfactuals) to figure out the 'contributions' -- because climate and stand GP vary by stand, you would to work with these together -- you cannot isolate stand-level GP from climate variables. 
+* Maybe one is that you extrapolate climate a lot and see how much it matters, that tells you, for climate, how much it mattered. 
+* Could do hypothetical where the shocks turn off (or add an autoregressive so the shocks could be increasing). 
+* Would it be useful to build a model without stand-level GPs and shocks to show that they are not sucking up climate variation? No. Would be more useful to trust the model is soaking up variation as the model defines them and develop hypotheticals to understand the model. 
+* Some times you can think of REASONABLE hypotheticals where you end up setting parameters to zero, but they have to make sense. 
+* Read the [new case study](https://betanalpha.github.io/assets/chapters_html/fertility.html#model-3)
 
 ## Notes before the meeting with Ben 
 * Is there an interesting VPD x SM angle?
