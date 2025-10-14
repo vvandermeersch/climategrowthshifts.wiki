@@ -59,6 +59,7 @@ A few bits:
 * See [ratings case study](https://betanalpha.github.io/assets/chapters_html/ratings.html) to check geometry vs model evaluation as issue (if it is the model evaluation, then you invest in parallelization etc.; otherwise you work on making the geometry better).
 * Fit recent data by itself versus old data by itself to see if you can help diagnose the problem. If they only get worse when you add them together then the model must be missing some changes the model needs to have added in.
 * Maybe it's non-linear climate responses that show up, maybe it's the species-level GP changing ... 
+* Whatever is wrong, you should most likely add it to the short-term models also, but if it's a shift in the predictors (you're in a different linear phase) then that could be okay.
 
 ## Notes before the meeting with Ben 
 * Is there an interesting VPD x SM angle?
