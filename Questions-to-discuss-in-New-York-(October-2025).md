@@ -1,4 +1,4 @@
-Mike 
+## Notes before the meeting with Mike 
 * Can we separate out predictive power of GPs versus climate predictors? (see also #48, #62 "How do species-level effects compare to stand-level effects? We would like to compare two possible extreme realities: one where all species at a site (and surrounding sites) are doing poorly or actually certain species are doing well across space?")
 * And we can separate out the two GPs? (see also [#23](https://github.com/vvandermeersch/climategrowthshifts/issues/23))
 * (If we could separate them ...) Could we estimate how different a single species' response is in different locations? 
@@ -15,6 +15,11 @@ Mike
 * 2-dimensional (space and phylogeny) GP for competition model?
 
 Lizzie moved some [HMM questions](https://github.com/temporalecologylab/seedsarentreal/wiki/Questions-to-discuss-in-October-2025)
+
+## Notes from meeting with Mike (14 October 2025)
+
+* Hierarchical GP for each stand (each stand is a draw from rho and gamma), and each stand is scaled by a species-specific $\kappa$
+* GP for each species 
 
 Ben
 * Is there an interesting VPD x SM angle?
