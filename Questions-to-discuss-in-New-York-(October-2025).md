@@ -56,7 +56,7 @@ A few bits:
 * beta $\times$ soil moisture is time-dependent component of the model, just like the GPs. If the time-series for the soil moisture is a 5 year slow change, then the stand-GP may pick it up -- they both are consistent with the data and you should see it in the posteriors. 
 
 ## We need speed!
-* See [ratings case study](https://betanalpha.github.io/assets/chapters_html/ratings.html)
+* See [ratings case study](https://betanalpha.github.io/assets/chapters_html/ratings.html) to check geometry vs model evaluation as issue (if it is the model evaluation, then you invest in parallelization etc.; otherwise you work on making the geometry better).
 
 ## Notes before the meeting with Ben 
 * Is there an interesting VPD x SM angle?
