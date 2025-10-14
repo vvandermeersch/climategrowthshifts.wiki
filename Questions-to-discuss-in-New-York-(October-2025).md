@@ -21,7 +21,7 @@ Lizzie moved some [HMM questions](https://github.com/temporalecologylab/seedsare
 * Hierarchical GP for each stand (each stand is a draw from rho and gamma), and each stand is scaled by a species-specific $\kappa$
 * GP for each species 
 
-Ben
+## Notes before the meeting with Ben 
 * Is there an interesting VPD x SM angle?
 * Can we solve the divergence problem now?
 * Let's model drought legacies! ([see here](https://github.com/vvandermeersch/climategrowthshifts/issues/41))
