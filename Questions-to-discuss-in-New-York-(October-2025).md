@@ -18,8 +18,15 @@ Lizzie moved some [HMM questions](https://github.com/temporalecologylab/seedsare
 
 ## Notes from meeting with Mike (14 October 2025)
 
+We have ...
 * Hierarchical GP for each stand (each stand is a draw from rho and gamma), and each stand is scaled by a species-specific $\kappa$
 * GP for each species 
+* Principled centering (meaning we have a baseline we center around)
+* Negative slopes for betas means the growth is less than the baseline behaviour of the GP (for that species) 
+* The model cannot currently compensate for species that grow faster than other species, exactly. So the GP has to soak it up, or the climate covariates. We could add a species-level baseline for the model to estimate. (We could visualize this possibility in some of the stand-level plots.)
+* We should think about the model as relative (proportional) behaviours (not absolute behaviours). For example, if the gamma on GP is log(2) larger than a beta, than the multiplicative change is twice as large. 
+* The GP encodes rigidity in the functional behaviour. To capture kinks it needs to go down to a short-length scale. This is called 'ringing.' Our GPs for the stand look like shocks. For these, you do not want to use a GP because what happens one year is not predictive the next year. A better model for that would be to do a two-level latent mixture model, as see in [Mike's sparsity chapter](https://betanalpha.github.io/assets/case_studies/modeling_sparsity.html)
+
 
 ## Notes before the meeting with Ben 
 * Is there an interesting VPD x SM angle?
