@@ -46,6 +46,13 @@ A few bits:
 * Consider changing the stand-level GP to be a baseline with the stand-level GP being deviations from the baseline ... right now we have common hyperparameters and simulate new GPs for each stand, an alternative model is (more aligned with a regular hierarchical model) where you can have fixed hyperparameters, you have a baseline GP for all stands and each stand has a correction (or offset). This will couple the functional behaviour but you have to answer all the annoying questions to answer to do this. 
 * For the above, we could look at our stand-level GPs and see if there is commonalities worth trying to capture. The model we have now is more flexible, so maybe that is what we want (says Lizzie).
 
+## Climate signal in the model?
+
+> The model captures climate responses due to year to year variation within individuals only? Or does it capture responses due to year to year variation within individuals and also across space? 
+
+* It captures variation in response to climate within individuals and across stands and how species grow .... We are modeling how individual trees grow, and how that growth changes with different climate predictors and stand-specific and we are also considering how similar trees within the same species grow. 
+* You can separate out stand-level variation due proportional change, but the individual-tree level variation is there too. 
+
 ## Notes before the meeting with Ben 
 * Is there an interesting VPD x SM angle?
 * Can we solve the divergence problem now?
