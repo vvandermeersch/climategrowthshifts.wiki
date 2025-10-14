@@ -36,7 +36,8 @@ A few bits:
 * Do the shock model first, then if you see nearby stands doing similar shocks, then maybe you can figure out a covariate to put them together (but I doubt it). 
 
 ## Thinking about separating out parts of the model 
-* "We would like to compare two possible extreme realities: one where all species at a site (and surrounding sites) are doing poorly or actually certain species are doing well across space?")" -- if we mean all the species at one site are doing poorly for a few years, then only the stand-level GP can accommodate that. 
+> We would like to compare two possible extreme realities: one where all species at a site (and surrounding sites) are doing poorly or actually certain species are doing well across space?
+* ... if we mean all the species at one site are doing poorly for a few years, then only the stand-level GP can accommodate that. 
 * Seems like we need to use hypotheticals (counterfactuals) to figure out the 'contributions' -- because climate and stand GP vary by stand, you would to work with these together -- you cannot isolate stand-level GP from climate variables. 
 * Maybe one is that you extrapolate climate a lot and see how much it matters, that tells you, for climate, how much it mattered. 
 * Could do hypothetical where the shocks turn off (or add an autoregressive so the shocks could be increasing). 
