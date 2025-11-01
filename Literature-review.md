@@ -32,3 +32,6 @@ Miscellaneous:
 
 Legacies:
 * [Vegetation growth responses to climate change: A cross-scale analysis of biological memory and time lags using tree ring and satellite data](https://onlinelibrary.wiley.com/doi/full/10.1111/gcb.17441)
+
+Growing season:
+* [Longer growing seasons will not offset growth loss in drought-prone temperate forests of Central-Southeast Europe](https://www.nature.com/articles/s41467-025-64568-8)
