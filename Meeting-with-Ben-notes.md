@@ -1,3 +1,7 @@
+### 24 November 2025 (Victor, Lizzie, and Ben!)
+* [Stand and tree level determinants of growth responses for Scots Pine](https://link.springer.com/article/10.1007/s00442-011-2132-8)
+* Contact of Ben's in Canada forest service or similar? He mentioned [Bethany Coulthard, PhD ](https://www.linkedin.com/in/bethany-coulthard-phd-b5026a359/overlay/about-this-profile/), Acting Director, Lulumexun Lands and Natural Resources Department
+
 ### 7 October 2025 (Victor, Lizzie, and Ben!)
 Discussion points:
 * Look at GP for a stand (click [here to be SAD](https://github.com/vvandermeersch/climategrowthshifts/issues/64) :disappointed_relieved:), see how poorly (our) climate predicts declines, discuss! Any other metrics? 
