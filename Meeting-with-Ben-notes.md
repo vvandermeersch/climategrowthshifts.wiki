@@ -1,3 +1,9 @@
+### 8 December 2025 (Victor, Lizzie, and Ben!)
+
+* Discussed the working shock model (yay Victor) and where we think species vary in their shock parameters
+* [Paper Ben shared about 1996 drought](https://journals.ametsoc.org/view/journals/bams/80/3/1520-0477_1999_080_0429_mtduts_2_0_co_2.xml?tab_body=pdf)
+* [Paper Ben shared about 2015 drought in PNW](https://iopscience.iop.org/article/10.1088/1748-9326/aa8fde/meta)
+
 ### 24 November 2025 (Victor, Lizzie, and Ben!)
 * [Stand and tree level determinants of growth responses for Scots Pine](https://link.springer.com/article/10.1007/s00442-011-2132-8)
 * Contact of Ben's in Canada forest service or similar? He mentioned [Bethany Coulthard, PhD ](https://www.linkedin.com/in/bethany-coulthard-phd-b5026a359/overlay/about-this-profile/), Acting Director, Lulumexun Lands and Natural Resources Department
