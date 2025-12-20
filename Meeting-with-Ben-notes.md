@@ -1,3 +1,7 @@
+### 21 January 2025 (Victor, Lizzie, and Ben!)
+
+- ACC attribution?
+
 ### 8 December 2025 (Victor, Lizzie, and Ben!)
 
 * Discussed the working shock model (yay Victor) and where we think species vary in their shock parameters
