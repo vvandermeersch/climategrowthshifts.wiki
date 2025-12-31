@@ -1,3 +1,5 @@
+**See also:** [Lizzie's lit review](https://github.com/vvandermeersch/climategrowthshifts/wiki/Literature-review) and [Lit on missing rings](https://github.com/vvandermeersch/climategrowthshifts/issues/88)
+
 #### Sept. 30
 
 Jotting down some ideas!
