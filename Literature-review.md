@@ -37,3 +37,13 @@ Legacies:
 
 Growing season:
 * [Longer growing seasons will not offset growth loss in drought-prone temperate forests of Central-Southeast Europe](https://www.nature.com/articles/s41467-025-64568-8)
+
+
+## Stuff Lizzie read in later 2025
+* [Temperature as a potent driver of regional forest drought stress and tree mortality](https://www.nature.com/articles/nclimate1693)
+* [Warming-induced tree growth may help offset increasing disturbance across the Canadian boreal forest](https://www.pnas.org/doi/abs/10.1073/pnas.2212780120)
+* [Recent gains in global terrestrial carbon stocks are mostly stored in nonliving pools](https://www.science.org/doi/abs/10.1126/science.adk1637) -- makes no sense, do not recommend
+* [Cross-biome synthesis of source versus sink limits to tree growth](https://www.science.org/doi/abs/10.1126/science.abm4875) -- well written but really hard to know what they did
+* [Younger trees in the upper canopy are more sensitive but also more resilient to drought](https://www.nature.com/articles/s41558-022-01528-w) -- not trust-worthy results
+* [Underestimation of volcanic cooling in tree-ring-based reconstructions of hemispheric temperatures](https://www.nature.com/articles/ngeo1394)
+
