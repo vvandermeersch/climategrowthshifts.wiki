@@ -1,6 +1,11 @@
-### 21 January 2025 (Victor, Lizzie, and Ben!)
+### 5 February 2025 (Victor, Lizzie, and Ben!)
 
 - ACC attribution?
+
+### 21 January 2025 (Victor, Lizzie, and Ben!)
+
+- Discussed how slow the model is and calculating GDD from monthly data
+- LGM article (not exactly related to this project: side conversation): https://www.nature.com/articles/s41586-021-03984-4
 
 ### 8 December 2025 (Victor, Lizzie, and Ben!)
 
