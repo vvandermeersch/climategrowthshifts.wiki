@@ -5,6 +5,9 @@
 - How to choose a sensible time window to group shocks (e.g. decade: 1950-59, 1960-69, etc.)? And is it problematic if a known drought period gets split across two windows (for example 1987–1992), potentially diluting its effect compared to something like 2010–2019?
 - Next: what's our plan? Model is running, but we can already come up with some ideas we want to test (+ figures)... see [here](https://github.com/vvandermeersch/climategrowthshifts/wiki/Shock-choc-shock-choc)
 
+Lizzie asks, are trees growing more or less?
+* Western US ... Ben is not sure, he thinks the last 20 years have not been great
+* Eastern US: Trees are growing faster and more maybe due to CO2 fertilization and summer precip (see article, 'Age class, longevity and growth rate relationships: protracted growth increases in old trees in the eastern United States') 
 
 
 ### 5 February 2026 (Victor, Lizzie, and Ben!)
