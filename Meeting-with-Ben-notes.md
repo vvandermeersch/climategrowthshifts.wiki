@@ -8,7 +8,7 @@
 Lizzie asks, are trees growing more or less?
 * Western US ... Ben is not sure, he thinks the last 20 years have not been great
 * Eastern US: Trees are growing faster and more maybe due to CO2 fertilization and summer precip (see article, 'Age class, longevity and growth rate relationships: protracted growth increases in old trees in the eastern United States') 
-
+* Check FIA data thinks Lizzie
 
 ### 5 February 2026 (Victor, Lizzie, and Ben!)
 
