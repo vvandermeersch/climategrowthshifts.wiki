@@ -2,6 +2,7 @@
 
 - East coast project: XBASE forced with climate... circularity?
 - last progresses on shock model (on 7 species!): adding non-concordance [looks good](https://github.com/vvandermeersch/climategrowthshifts/issues/97) (to me), and trees stands with high non-concordance [really seem less concordant](https://github.com/vvandermeersch/climategrowthshifts/issues/103)... look [here](https://github.com/vvandermeersch/climategrowthshifts/issues/102) for some preliminary results and ugly figures
+- Sooo...what's our plan? Model is running, but we can already come up with some ideas we want to test (+ figures)
 
 
 ### 5 February 2026 (Victor, Lizzie, and Ben!)
