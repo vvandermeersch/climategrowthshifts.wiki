@@ -2,7 +2,9 @@
 
 - East coast project: XBASE forced with climate... circularity?
 - last progresses on shock model (on 7 species!): adding non-concordance [looks good](https://github.com/vvandermeersch/climategrowthshifts/issues/97) (to me), and trees stands with high non-concordance [really seem less concordant](https://github.com/vvandermeersch/climategrowthshifts/issues/103)... look [here](https://github.com/vvandermeersch/climategrowthshifts/issues/102) for some preliminary results and ugly figures
-- Sooo...what's our plan? Model is running, but we can already come up with some ideas we want to test (+ figures)... see [here](https://github.com/vvandermeersch/climategrowthshifts/wiki/Shock-choc-shock-choc)
+- How to choose a sensible time window to group shocks (e.g. decade: 1950-59, 1960-69, etc.)? And is it problematic if a known drought period gets split across two windows (for example 1987–1992), potentially diluting its effect compared to something like 2010–2019?
+- Next: what's our plan? Model is running, but we can already come up with some ideas we want to test (+ figures)... see [here](https://github.com/vvandermeersch/climategrowthshifts/wiki/Shock-choc-shock-choc)
+
 
 
 ### 5 February 2026 (Victor, Lizzie, and Ben!)
