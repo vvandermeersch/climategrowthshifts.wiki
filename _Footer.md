@@ -108,4 +108,3 @@ $$
 \log(y_i) \sim \text{Normal}(\mu_i, \sigma)
 $$
 
-where the expected log-growth is
