@@ -1,3 +1,16 @@
+### 19 March 2026 (Victor and Ben! Lizzie arrived late)
+20th Century
+* https://crudata.uea.ac.uk/cru/data/hrg/
+* https://crudata.uea.ac.uk/cru/data/drought/
+More recent
+* ERA5 (since 1948) 
+* Drought Monitor starts in 2000 (https://droughtmonitor.unl.edu/) 
+
+Should we layer on wildfire data and beetle data? (Frame from ecological perspective rather than an climatological reconstruction -- unified framework for endogenous and exogenous drivers of tree growth.) 
+
+Can the VS (Vaganov Shaskin) model get shocks? 
+* Matlab version: https://github.com/kanchukaitis/vsm
+
 ### 25 February 2026 (Victor, Lizzie, and Ben!)
 
 - East coast project: XBASE forced with climate... circularity?
