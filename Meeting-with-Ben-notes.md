@@ -1,3 +1,7 @@
+### 27 April 2026 (Victor and Ben and Lizzie!)
+* Divergence problem someday? Ben begrudingly shared a [new article](https://www.sciencedirect.com/science/article/pii/S1125786525001134)
+* People to look out for at EGU? [Jan Esper](https://www.climatology.uni-mainz.de/staff-and-students/jan-esper/), [Ulf](https://www.geog.cam.ac.uk/people/buentgen/) and [Laia Andreu Hayles](https://www.creaf.cat/en/about-us/our-people/laia-andreu-hayles)
+
 ### 19 March 2026 (Victor and Ben! Lizzie arrived late)
 20th Century
 * https://crudata.uea.ac.uk/cru/data/hrg/
