@@ -25,6 +25,17 @@ This model estimates tree growth as a function of the focal tree basal area and 
 
 ---
 
+# Transformed Data
+
+$$
+L = \text{chol}(\Sigma)
+$$
+
+$$
+\mathrm{neighbor\_relBA} = \frac{\mathrm{neighbor\_BA}}{BA_0}
+$$
+---
+
 # Parameter Definitions
 
 | Parameter | Meaning |
