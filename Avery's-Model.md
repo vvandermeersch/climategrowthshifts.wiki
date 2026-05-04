@@ -129,7 +129,7 @@ $$
 For each neighbor $j$:
 
 $$
-BAcomp_{ij} = neighbor\_relBA_j^{-\alpha}
+BAcomp_{ij} = neighbor\_{relBA_j}^{-\alpha}
 $$
 
 Combined basal area effect:
@@ -145,7 +145,7 @@ $$
 Trait distance:
 
 $$
-d_{ij} = |traits_{neighbor\_sp_j} - traits_{tree\_sp_i}|
+d_{ij} = |traits_{neighbor\_sp_j} - traits_{tree\_{sp_i}}|
 $$
 
 Competition term:
@@ -177,7 +177,7 @@ Ring width is modeled as lognormal:
 $$
 y_i \sim LogNormal
 \left(
-\mu_{tree\_{sp_i}} + \log(totalcomp_i),\ base\_var_{tree\_sp_i}
+\mu_{tree\_{sp_i}} + \log(totalcomp_i),\ base\_{var_{tree\_{sp_i}}}
 \right)
 $$
 
@@ -186,7 +186,7 @@ Equivalent form:
 $$
 \log y_i \sim Normal
 \left(
-\mu_{tree\_{sp_i}} + \log(totalcomp_i),\ base\_var_{tree\_{sp_i}}^2
+\mu_{tree\_{sp_i}} + \log(totalcomp_i),\ base\_{var_{tree\_{sp_i}}}
 \right)
 $$
 
