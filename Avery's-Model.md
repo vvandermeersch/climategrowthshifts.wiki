@@ -6,62 +6,194 @@ This model estimates tree growth as a function of the focal tree basal area and 
 
 ---
 
-# Data Inputs
+# Model Specification
 
-| Variable | Description |
-|---|---|
-| $N_{\text{obs}}$ | number of observations |
-| $S$ | number of species |
-| $y$ | ring width observations |
-| $N_{\text{neighbors}}$ | total number of neighbors |
-| $\mathrm{tree\_sp}$| species of focal tree |
-| $\mathrm{tree\_{N\_neighbs}}$ | number of neighbors for each tree |
-| $\mathrm{tree\_{start\_idxs}}$ | starting indices of neighbors |
-| $\mathrm{tree\_{end\_idxs}}$ | ending indices of neighbors |
-| $\mathrm{neighbor\_BA}$ | basal area of neighbors |
-| $\mathrm{neighbor\_sp}$ | species of neighbors |
-| $BA_0$ | baseline basal area for neighbors |
-| $\Sigma$ | species trait covariance matrix |
+## Data
+
+- $Nobs$: number of focal tree observations  
+- $S$: number of species  
+- $N_{neighbors}$: total number of neighbor records  
+
+For each focal tree $i = 1,\dots,Nobs$:
+
+- $y_i$: observed ring width  
+- $tree\_{sp_i}$: species identity of focal tree  
+- $tree\_{N\_{neighbs_i}}$: number of neighbors of tree $i$  
+- neighbor records for tree $i$ are stored from index $a_i$ to $b_i$, where:
+
+$$
+a_i = tree\_{startidxs_i}
+$$
+
+$$
+b_i = tree\_{endidxs_i}
+$$
+
+For each neighbor $j = 1,\dots,N_{neighbors}$:
+
+- $neighbor\_{BA_j}$: basal area of neighbor  
+- $neighbor\_{sp_j}$: species identity of neighbor  
+
+Other inputs:
+
+- $BA0$: baseline basal area  
+- $\Sigma$: species trait covariance matrix
+
+---
+
+## Transformed Data
+
+Relative neighbor basal area:
+
+$$
+neighbor\_{relBA_j}= \frac{neighbor\_{BA_j}}{BA0}
+$$
+
+Cholesky factor:
+
+$$
+L = chol(\Sigma)
+$$
+
+so that:
+
+$$
+\Sigma = LL^T
+$$
 
 ---
 
-# Transformed Data
+## Parameters
 
-$$
-L = \text{chol}(\Sigma)
-$$
+For each species $s = 1,\dots,S$:
 
-$$
-\mathrm{neighbor\_relBA} = \frac{\mathrm{neighbor\_BA}}{BA_0}
-$$
----
+- $\mu_s$: baseline log-growth mean  
+- $base\_{var_s}$: lognormal scale parameter  
+- $traits_s$: latent species trait  
 
-# Parameter Definitions
+Global parameters:
 
-| Parameter | Meaning |
-|---|---|
-| $\mu$ | base growth mean |
-| $\mathrm{base\_var}$ | base growth variance |
-| $\alpha$ | effect of neighbor basal area |
-| $\beta_1$ | slope of competition on growth |
-| $\beta_2$ | factor of trait distance in phylogenetic term |
-| $\text{traits}$ | latent species traits |
-| $\kappa$ | effect of phylogenetic competition at no trait distance |
+- $\alpha > 0$: effect of neighbor basal area  
+- $\beta_1 > 0$: overall competition coefficient  
+- $\beta_2$: trait-distance decay parameter  
+- $\kappa$: maximum phylogenetic competition strength  
 
 ---
-# Priors
+
+## Priors
+
 $$
-\alpha \sim \text{Normal}\left(0, 0.1\right)
+\alpha \sim Normal(0,\ 0.1)
 $$
 
 $$
-\beta_1 \sim \text{Normal}\left(1,1\right)
+\beta_1 \sim Normal(1,\ 1)
 $$
 
 $$
-\beta_2 \sim \text{Normal}\left(1,1\right)
+\beta_2 \sim Normal(1,\ 1)
 $$
 
 $$
-\kappa \sim \text{Normal}\left(0.1,0.1\right)
+\kappa \sim Normal(0.1,\ 0.1)
 $$
+
+For each species $s$:
+
+$$
+\mu_s \sim Normal(0.7,\ 0.3)
+$$
+
+$$
+base\_{var_s} \sim Normal(0.5,\ 0.3), \quad base\_var_s > 0
+$$
+
+Latent traits:
+
+$$
+traits \sim MVN(0,\Sigma)
+$$
+
+---
+
+## Competition Model
+
+For focal tree $i$, let neighbor set be:
+
+$$
+j = a_i,\dots,b_i
+$$
+
+### Basal Area Competition
+
+For each neighbor $j$:
+
+$$
+BAcomp_{ij} = neighbor\_relBA_j^{-\alpha}
+$$
+
+Combined basal area effect:
+
+$$
+BAprod_i = \prod_{j=a_i}^{b_i} BAcomp_{ij}
+$$
+
+---
+
+### Phylogenetic Competition
+
+Trait distance:
+
+$$
+d_{ij} = |traits_{neighbor\_sp_j} - traits_{tree\_sp_i}|
+$$
+
+Competition term:
+
+$$
+phylocomp_{ij} = 1 - \kappa e^{-\beta_2 d_{ij}}
+$$
+
+Combined phylogenetic effect:
+
+$$
+PhyloProd_i = \prod_{j=a_i}^{b_i} phylocomp_{ij}
+$$
+
+---
+
+### Total Competition Multiplier
+
+$$
+totalcomp_i = \beta_1 \cdot BAprod_i \cdot PhyloProd_i
+$$
+
+---
+
+## Observation Model
+
+Ring width is modeled as lognormal:
+
+$$
+y_i \sim LogNormal
+\left(
+\mu_{tree\_{sp_i}} + \log(totalcomp_i),\ base\_var_{tree\_sp_i}
+\right)
+$$
+
+Equivalent form:
+
+$$
+\log y_i \sim Normal
+\left(
+\mu_{tree\_{sp_i}} + \log(totalcomp_i),\ base\_var_{tree\_{sp_i}}^2
+\right)
+$$
+
+---
+
+## Interpretation
+
+- Larger neighboring basal area decreases growth through $\alpha$  
+- Similar trait values create stronger competition through $\kappa$ and $\beta_2$  
+- Species differ in baseline growth and latent ecological traits
