@@ -189,11 +189,3 @@ $$
 \mu_{tree\_{sp_i}} + \log(totalcomp_i),\ base\_{var_{tree\_{sp_i}}}
 \right)
 $$
-
----
-
-## Interpretation
-
-- Larger neighboring basal area decreases growth through $\alpha$  
-- Similar trait values create stronger competition through $\kappa$ and $\beta_2$  
-- Species differ in baseline growth and latent ecological traits
