@@ -145,7 +145,7 @@ $$
 Trait distance:
 
 $$
-d_{ij} = |traits_{neighbor\_sp_j} - traits_{tree\_{sp_i}}|
+d_{ij} = |traits_{neighbor\_{sp_j}} - traits_{tree\_{sp_i}}|
 $$
 
 Competition term:
