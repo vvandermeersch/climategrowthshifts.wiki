@@ -73,10 +73,10 @@ For each species $s = 1,\dots,S$:
 
 Global parameters:
 
-- $\alpha > 0$: effect of neighbor basal area  
-- $\beta_1 > 0$: overall competition coefficient  
-- $\beta_2$: trait-distance decay parameter  
-- $\kappa$: maximum phylogenetic competition strength  
+- $\alpha > 0$: effect of neighbor basal area in BA term
+- $\beta_1 > 0$: overall competition effect 
+- $\beta_2$: factor of trait distance in phylo competition
+- $\kappa$: effect of phylogenetic competition when the trait distance is 0
 
 ---
 
