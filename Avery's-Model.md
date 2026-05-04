@@ -105,7 +105,7 @@ $$
 $$
 
 $$
-base\_{var_s} \sim Normal(0.5,\ 0.3), \quad base\_var_s > 0
+base\_{var_s} \sim Normal(0.5,\ 0.3), \quad base\_{var_s} > 0
 $$
 
 Latent traits:
