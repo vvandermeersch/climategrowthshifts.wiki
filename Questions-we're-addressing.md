@@ -2,6 +2,7 @@
 * How does climate affect tree growth (and maybe: has this changed in recent years) across western North America (minus Canada mostly) and beyond maybe?
 
 ### Related questions 
+* From May 2026: Do trees that have shocks grow less in non-shock years than non-shocky-trees?
 * Effect of longer GSL vs warmer? (Or is this better to focus this on east coast trees where seasons are longer but not so much drier?)
 * How do VPD and soil moisture interact to affect tree growth? 
 * Look for shift over time (after 2010)? Probably subset down to the few species where you have a lot of later data and/or focus on MORA. 
