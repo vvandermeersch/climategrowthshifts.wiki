@@ -11,7 +11,7 @@ For the $\kappa$ model and Avery's model ...
 For each focal tree $i = 1,\dots,Nobs$:
 
 - $y_i$: observed ring width  
-- $tree\_{sp_i}$: species identity of focal tree  
+- $tree\_{sp_i}$: species of focal tree  
 - $tree\_{N\_{neighbs_i}}$: number of neighbors of tree $i$  
 - neighbor records for tree $i$ are stored from index $a_i$ to $b_i$, where:
 
@@ -30,7 +30,7 @@ For each neighbor $j = 1,\dots,N_{neighbors}$:
 
 Other inputs:
 
-- $BA0$: baseline basal area  
+- $BA0$: base BA for neighbors
 - $\Sigma$: species trait covariance matrix
 
 ---
@@ -61,7 +61,7 @@ $$
 
 For each species $s = 1,\dots,S$:
 
-- $\mu_s$: baseline log-growth mean  
+- $\mu_s$: base growth mean  
 - $basevar_s$: lognormal scale parameter  
 - $traits_s$: latent species trait  
 
@@ -185,9 +185,3 @@ $$
 $$
 
 ---
-
-## Interpretation
-
-- Larger neighboring basal area decreases growth through $\alpha$  
-- Similar trait values create stronger competition through $\kappa$ and $\beta_2$  
-- Species differ in baseline growth and latent ecological traits
