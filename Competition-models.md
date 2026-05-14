@@ -1,6 +1,6 @@
 For the $\kappa$ model and Avery's model ...
 
-# Model Specification
+# Model Specification for Avery's Model
 
 ## Data
 
