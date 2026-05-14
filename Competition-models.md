@@ -151,7 +151,7 @@ $$
 Combined phylogenetic effect:
 
 $$
-PhyloProd_i = \prod_{j=a_i}^{b_i} phylocomp_{ij}
+Phyloprod_i = \prod_{j=a_i}^{b_i} phylocomp_{ij}
 $$
 
 ---
@@ -159,7 +159,7 @@ $$
 ### Total Competition Multiplier
 
 $$
-totalcomp_i = \beta_1 \cdot BAprod_i \cdot PhyloProd_i
+totalcomp_i = \beta_1 \cdot BAprod_i \cdot Phyloprod_i
 $$
 
 ---
