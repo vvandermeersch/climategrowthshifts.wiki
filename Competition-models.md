@@ -190,41 +190,51 @@ $$
 
 ---
 
-# Data Inputs
+## Data
 
-| Variable | Description |
-|---|---|
-| $N_f$ | number of focal trees |
-| $N_i$ | number of neighbouring species around focal tree $i$ |
-| $b_{it}$ | basal area of neighbour species |
-| $corr_{it}$ | phylogenetic correlation between focal tree and neighbour |
-| $bf_i$ | basal area of focal tree |
-| $y_i$ | observed annual tree growth (mm) |
+- $N_f$: number of focal trees
+- $N_total$: total number of neighbouring species
 
----
+For each focal tree $i= 1, \dots, Nf$:
 
-# Model Constants
+- $N_i$: number of neighbouring species around focal tree $i$
+- $bf_i$: basal area of focal tree
+- $y_i$: observed annual tree growth (mm)
+- neighbor records for tree $i$ are stored from index $a_i$ to $b_i$, where:
 
-| Constant | Meaning |
-|---|---|
-| $bf_0$ | reference basal area constant (2) |
-| $BA_{compet0}$ | baseline competition constant (16) |
+$$
+a_i = tree\_{startidxs_i}
+$$
 
----
+$$
+b_i = tree\_{endidxs_i}
+$$
 
-# Parameter Definitions
+For each neighboring species $j=i,\dots,N_{neighbors}$:
 
-| Parameter | Meaning |
-|---|---|
-| $y_0$ | baseline growth rate |
-| $r$ | scaling factor controlling effect of focal tree basal area |
-| $k$ | exponent controlling how strongly phylogenetic similarity affects competition |
-| $\beta$ | strength of competition effect |
-| $\sigma$ | standard deviation of log growth |
+- $b_j$: basel area of neighbouring species
+- $corr_j$: phylogenetic correlation between focal tree and neighbour
 
 ---
 
-# Priors
+## Model Constants
+
+- $bf_0$: reference basal area constant (2)
+- $BA_{compet0}$: baseline competition constant (16)
+
+---
+
+## Parameter Definitions
+
+- $y_0$: baseline growth rate |
+- $r$: scaling factor controlling effect of focal tree basal area 
+- $k$: exponent controlling how strongly phylogenetic similarity affects competition 
+- $\beta$: strength of competition effect 
+- $\sigma$: standard deviation of log growth 
+
+---
+
+## Priors
 
 The model uses the following prior distributions:
 
@@ -250,7 +260,7 @@ $$
 
 ---
 
-# Resource Availability
+## Resource Availability
 
 The available resources for focal tree $i$ are modeled as
 
@@ -262,7 +272,7 @@ where $bf_i$ is the basal area of the focal tree.
 
 ---
 
-# Competition Term
+## Competition Term
 
 Competition from neighbouring species is calculated as
 
@@ -277,7 +287,7 @@ B_i = \sum_{t=1}^{N_i} b_{it} \cdot (corr_{it})^k
 $$
 
 ---
-# Likelihood
+## Likelihood
 
 For each focal tree $i$:
 
