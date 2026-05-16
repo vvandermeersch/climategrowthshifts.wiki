@@ -283,7 +283,7 @@ $$
 where the phylogenetically weighted basal area of neighbours is
 
 $$
-B_i = \sum_{t=1}^{N_i} b_{it} \cdot (corr_{it})^k
+B_i = \sum_{j=a_i}^{b_i} b_{j} \cdot (corr_{j})^k
 $$
 
 ---
