@@ -164,7 +164,7 @@ $$
 
 ---
 
-## Observation Model
+## Likelihood
 
 Ring width is modeled as lognormal:
 
