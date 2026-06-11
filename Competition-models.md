@@ -1,4 +1,4 @@
-For the $\kappa$ model and Avery's model ...
+For the $\delta$ model and Avery's model ...
 
 # Model Specification for Avery's Model
 
@@ -186,7 +186,7 @@ $$
 
 ---
 
-# Model Specification of Kappa model
+# Model Specification of $\delta$ model
 
 ---
 
