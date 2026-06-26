@@ -1,11 +1,10 @@
-### Meeting Lizzie and Neil on 9 June 2026 
+### Meeting: Lizzie and Neil on 9 June 2026 
 
-These are a selection of what Neil sent me after the meeting (the full notes are in ChatsNeilPederson)
+Below are a selection of what Neil sent me after the meeting (the full notes are in ChatsNeilPederson)
 
 The common high frequency growth variation that is hard to explain, but fascinating. I love that.
 
 This doesn’t help understand that, but it seems you need a random ‘genetic’ factor/model, too.
-
 
 We are limited in what we know and understand and what we can grasp (by our brains, culture, and technology). Plant phys people have their devices to get at small scales, but are limited by the phase of tree growth, scale of tree growth, and replication of trees.
 
