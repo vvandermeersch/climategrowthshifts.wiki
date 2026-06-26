@@ -55,3 +55,5 @@ And some papers I (Lizzie) pulled to look at based on chatting with Neil (he rec
 * Esper_etal_2002 (Science)
 * Esper_etal_2016 (QuantSci)
 * Esper_&_Frank_2009
+
+Neil asked me how our approach differs from Anderson-Teixeira so I looked up some articles, she is senior on the Dow 2022 paper know well and this just came out: https://onlinelibrary.wiley.com/doi/full/10.1111/ele.70291
