@@ -50,8 +50,8 @@ I’ve been strong infkuenced by Stephen Jackson’s paper here:  https://online
 
 And some papers I (Lizzie) pulled to look at based on chatting with Neil (he recommended Esper and Carrer):
 
-Carrer_&_Urbinata_2004
-Carrer_etal_2010
-Esper_etal_2002 (Science)
-Esper_etal_2016 (QuantSci)
-Esper_&_Frank_2009
+* Carrer_&_Urbinata_2004
+* Carrer_etal_2010
+* Esper_etal_2002 (Science)
+* Esper_etal_2016 (QuantSci)
+* Esper_&_Frank_2009
