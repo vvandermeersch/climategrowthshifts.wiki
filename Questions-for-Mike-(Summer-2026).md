@@ -1,1 +1,1 @@
-- individual GPs: microenv., allometry, and how length scale estimates shift
+- individual GPs: microenv., allometry, and shifts in length scale estimates
