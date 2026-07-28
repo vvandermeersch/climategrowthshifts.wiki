@@ -1,5 +1,25 @@
 **See also:** [Lizzie's lit review](https://github.com/vvandermeersch/climategrowthshifts/wiki/Literature-review) and [Lit on missing rings](https://github.com/vvandermeersch/climategrowthshifts/issues/88)
 
+#### July 28
+
+Some quotes from Mike:
+
+> phi is really more “probability of concordant shock in stand” rather than “probability of stand-level shock”, right?  
+
+> phi and omega are fine with sufficiently informative subscripts.  I think it would be helpful to explicitly use “tree” when for the omega, to make the stand/tree progression more obvious.  You can always be super explicit,
+> p( tree_shock | stand concordance ) * p( stand concordance )
+> or even
+> phi_{stand concordance} * omega_{tree_shock | stand concordance }
+> The trick is making that more compact.  Maybe 
+> phi_{sc} * omega_{ts sc)?
+> For the more detailed derivations I think it’s fine to use separate greek letters, such as
+> p( tree_shock | stand concordance ) -> omega
+> p( tree_shock | not stand concordance ) -> rho
+> p( stand concordance ) -> phi,
+> to keep the equations from being too ungainly.
+
+> Because you all are the ecologists you will have the final word, but in my understanding p(z_s = 1) is really capturing the environment of a stand — cold snaps, storms, even things like volcanic eruptions spewing ash that block the sun — and so doesn’t have anything to do with species biology and should be independent of species.  On the other hand p(z_t = 1 | z_s = 1) captures a tree's response to that environment and so variation by species seems reasonable.
+
 #### Sept. 30
 
 Jotting down some ideas!
