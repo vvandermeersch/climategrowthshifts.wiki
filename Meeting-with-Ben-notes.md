@@ -1,3 +1,19 @@
+### 6 August 2026 (Victor and Ben and Lizzie!)
+* Ben is exited about the work! He even seemed to not be embarrassed if we send it to Science first. Away we goooo!
+* What is the relative influence of phi VPD and WP -- basically, can we make some plots to better interpret the 0.2 effect ...
+* We still need the climate betas from a model without shocks
+* We need to run 1900 onward (or 1920 I guess, but Lizzie is excited for 1900)
+* Speaking of going further back in time, Ben is excited to see the shocks in the 1600s...that's another project!
+* We need to do TWO important sensitivities analyses before running forward:
+1. what's the size of the VPD x WP on linear(ish) climate and shocks? Run on a subsample of data (1960 onward, subsample the uber-common species)
+2. what's the result if you subsample to the 2010 stands?
+* Forecasting: Let's start with IPSL/CNRM/GFDL and do just the overlapping historical period (if it works, we can do 245 moderate warming only) using this [this dataset](https://www.nature.com/articles/s41597-024-04188-x)
+* Alternative [projections](https://doi.ccs.ornl.gov/dataset/9d3ff396-992d-5bd7-ab02-d21ec6193147) (Daymet/Livneh based)... I think it goes with [this paper](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2022EF002734)
+* Also, this paper on 2015 being weird in the PNW: https://iopscience.iop.org/article/10.1088/1748-9326/aa8fde
+* Divide out the middle rockies
+* Reviewers: Bill Anderegg (Ben is in COI with everyone else who has touched a western tree ring)
+
+
 ### 27 April 2026 (Victor and Ben and Lizzie!)
 * Divergence problem someday? Ben begrudingly shared a [new article](https://www.sciencedirect.com/science/article/pii/S1125786525001134)
 * People to look out for at EGU? [Jan Esper](https://www.climatology.uni-mainz.de/staff-and-students/jan-esper/), [Ulf](https://www.geog.cam.ac.uk/people/buentgen/) and [Laia Andreu Hayles](https://www.creaf.cat/en/about-us/our-people/laia-andreu-hayles)
