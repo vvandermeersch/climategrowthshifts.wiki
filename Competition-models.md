@@ -227,7 +227,7 @@ For each neighboring species $j=i,\dots,N_{neighbors}$:
 ## Parameter Definitions
 
 - $y_0$: baseline growth rate |
-- $r$: scaling factor controlling effect of focal tree basal area 
+- $\gamma$: scaling factor controlling effect of focal tree basal area 
 - $k$: exponent controlling how strongly phylogenetic similarity affects competition 
 - $\beta$: strength of competition effect 
 - $\sigma$: standard deviation of log growth 
@@ -265,7 +265,7 @@ $$
 The available resources for focal tree $i$ are modeled as
 
 $$
-A_i = r \cdot (bf_i - bf_0)
+A_i = \gamma \cdot (bf_i - bf_0)
 $$
 
 where $bf_i$ is the basal area of the focal tree.
