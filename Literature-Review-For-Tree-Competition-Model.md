@@ -29,3 +29,32 @@ to find out whether it is necessary to make the coefficient of this predictor di
 - In model assessment, forestecology emphasizes out-of-sample predictive performance, using RMSE under spatial cross-validation to account for spatial autocorrelation. By comparison, the current $\kappa$ model analysis emphasizes posterior inference, parameter identifiability, posterior reasonableness, and posterior predictive/retrodictive checks.
 
 - Bayesian computation: forestecology uses a conjugate Bayesian linear regression with closed-form posterior distributions (normal/inverse Gamma conjugacy), whereas the nonlinear structure of the $\kappa$ model requires posterior approximation using HMC/MCMC.
+
+# [The importance of competition and facilitation for global tree diversity](https://www.nature.com/articles/s41586-026-10349-2)
+## Main Goal: Quantifying the importance and latitudinal trends of competitive and facilitative interactions among neighboring species.
+
+## Mthod:
+- **1. Data collection**: Tree census data were obtained from 17 large, permanent forest dynamics plots distributed in latitudes ranging from 5.25° S to 47.20° N. The plot size varies from 15.32 to 60 ha. Plot census methods followed the ForestGEO network’s standard protocol (https://www.forestgeo.si.edu/), which includes all stems ≥1 cm in DBH (1.3 m above the ground). All of the main stems were identified to species, measured, and mapped to their relative spatial coordinates within each plot.
+- **2. Latitude Adjustment**: To prevent the confounding climate effect caused by the difference in elevation of the 17 forest plots, the latitudes of the plots were adjusted. 
+
+$$
+\text{Adj.lat} = |\text{real lat}| + \frac{max.elevation + min.elevation} {2 \times 111}
+$$
+
+- **3. Quantifying Neighborhood Interaction: ** The Individual Abundance-Area Relationship (IAAR) and Individual Species-Area Relationship (ISAR) were computed to represent the average abundance and richness within a defined region whose diameter equals to 2 around each focal species. 
+- **4. Defining Relative Interactions:** $\text{IAAR}_i0$ and $\text{ISAR}_i0$ for each focal species i is a measurement of baseline or average expectation neighborhood anundance and richness. They were calculated from the non-focal trees within the same DBH classes in a defined spatial area. 
+The Relative Neighborhood Abundance (RNA) and the Relative Neighborhood Richness (RNS) is calculated as follows.
+
+$$
+\begin{aligned}
+\text{RNA}_i &= \frac{\text{IAAR}_i}{\text{IAAR}_{i0}} \\
+\text{RNS}_i &= \frac{\text{ISAR}_i}{\text{ISAR}_{i0}}
+\end{aligned}
+$$
+
+If $\text{RNA}_i$ or $\text{RNS}_i$ is greater than 1, then this focal species has a facilitative interaction with its neighborhood compared to the null expectation over the whole forest plot. It suggests that the focal species directly, or indirectly, promotes the establishmen, growth, or survival of the other tree species within its neighborhood. Otherwise if $\text{RNA}_i$ or $\text{RNS}_i$ is less than 1, this focal species has a competitive interaction with its neighborhood. 
+
+- **5. Statistical Significance Test:** Whether the postive/ neigative neighborhood interaction is statistically significant is evaluted using a local random labelling null model.
+- **6. Latitudinal Gradient Analysis:** The proportions of facilitative and competitive focal species were computed in each plot. Following that, the analysis was conducted on how the proportions changed across different adjusted latitudinal gradient, often in relation to MAT.
+
+## Conclusion: 
