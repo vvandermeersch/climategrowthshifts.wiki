@@ -59,5 +59,7 @@ If $\text{RNA}_i$ or $\text{RNS}_i$ is greater than 1, then this focal species h
 
 ## Conclusion: 
 The focal species that has facilitative neighborhood effects decreases, and equivalently, the species that has competitive neighborhood effects increases from tropics to higher latitude. This is consistent with machanisms like such as a decrease in leguminous species, a reduced role of non-AM fungi symbioses, and weaker canopy nursing effects.
+
 Near the equator, there are approximately equal proportions of positive and negative neighborhood interactions.
+
 Mean Annual Temperature (MAT) is strongly correlated with the proportion of positive neighborhood effects, suggesting temperature modulates the importance of facilitation and competition
