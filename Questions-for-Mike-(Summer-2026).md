@@ -1,4 +1,5 @@
 - individual GPs: microenv., allometry, and shifts in length scale estimates
 - wtf Pareto min. sample size?
+- what's the best way to check prior and likelihood sensitivity? (e.g. powerscale stuff)
 - normal x half_normal conjugate
 - where to put climate in the shocks?
