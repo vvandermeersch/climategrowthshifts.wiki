@@ -1,1 +1,3 @@
 - individual GPs: microenv., allometry, and shifts in length scale estimates
+- wtf Pareto min. sample size?
+- normal x half_normal conjugate
