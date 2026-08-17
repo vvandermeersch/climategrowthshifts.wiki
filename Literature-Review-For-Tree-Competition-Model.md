@@ -58,3 +58,6 @@ If $\text{RNA}_i$ or $\text{RNS}_i$ is greater than 1, then this focal species h
 - **6. Latitudinal Gradient Analysis:** The proportions of facilitative and competitive focal species were computed in each plot. Following that, the analysis was conducted on how the proportions changed across different adjusted latitudinal gradient, often in relation to MAT.
 
 ## Conclusion: 
+The focal species that has facilitative neighborhood effects decreases, and equivalently, the species that has competitive neighborhood effects increases from tropics to higher latitude. This is consistent with machanisms like such as a decrease in leguminous species, a reduced role of non-AM fungi symbioses, and weaker canopy nursing effects.
+Near the equator, there are approximately equal proportions of positive and negative neighborhood interactions.
+Mean Annual Temperature (MAT) is strongly correlated with the proportion of positive neighborhood effects, suggesting temperature modulates the importance of facilitation and competition
