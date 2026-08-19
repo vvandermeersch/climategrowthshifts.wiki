@@ -302,3 +302,12 @@ $$
 $$
 
 ---
+
+## Next steps ....
+
+Towards the end of the summer (17 August 2026) Lizzie and Devina met and agreed on next steps:
+
+1. Write up where we are at, including with the MORA data results (including comparing 1 year growth to averaged growth)
+2. Devina asked about ecological predictions and we discussed different effects for different species, smaller trees experiencing more competition and lower competition across elevations. She will start working on these (for elevation, we will just subset the data by elevation and run the model). 
+3. Next would be work on another dataset.
+... plus things we discussed to do that I am forgetting. 
