@@ -1,4 +1,4 @@
-### 26 August 2026 (Victor and Ben and Lizzie!)
+### 26 August 2026 (Victor and Ben and Lizzie)
 * I didn't take many notes but I had some ideas during the meeting that I wrote down here [here](https://github.com/vvandermeersch/climategrowthshifts/issues/157#issuecomment-5429953158)
 
 ### 6 August 2026 (Victor and Ben and Lizzie!)
