@@ -1,3 +1,6 @@
+### 26 August 2026 (Victor and Ben and Lizzie!)
+* I didn't take many notes but I had some ideas during the meeting that I wrote down here [here](https://github.com/vvandermeersch/climategrowthshifts/issues/157#issuecomment-5429953158)
+
 ### 6 August 2026 (Victor and Ben and Lizzie!)
 * Ben is exited about the work! He even seemed to not be embarrassed if we send it to Science first. Away we goooo!
 * What is the relative influence of phi VPD and WP -- basically, can we make some plots to better interpret the 0.2 effect ...
