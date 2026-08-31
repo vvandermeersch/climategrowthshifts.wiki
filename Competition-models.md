@@ -307,8 +307,13 @@ $$
 
 Towards the end of the summer (17 August 2026) Lizzie and Devina met and agreed on next steps:
 
-1. Write up where we are at, including with the MORA data results (including comparing 1 year growth to averaged growth)
+1. Write up where we are at, including with the MORA data results (including comparing 1 year growth to averaged growth) 
 2. Devina asked about ecological predictions and we discussed different effects for different species, smaller trees experiencing more competition and lower competition across elevations. She will start working on these (for elevation, we will just subset the data by elevation and run the model). 
 3. Next would be work on another dataset.
 
 ... plus things we discussed to do that I am forgetting. 
+
+On 31 August 2026: 
+1. This is basically done, Lizzie and Victor just needs to review it. 
+2. This is in progress, we should review the results by species names (by end of September, to present to Janneke). And also ideally do the elevation for TSHE and THPL (check which species are common across elevations).
+3. We are en route on HF and BCI!
