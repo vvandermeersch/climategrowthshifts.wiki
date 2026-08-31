@@ -1,4 +1,4 @@
-This is the lit review page for the tree competition paper. 
+This is the lit review page for the tree competition paper. See also [issue 144](https://github.com/vvandermeersch/climategrowthshifts/issues/144).
 
 # [The forestecology R package for fitting and assessing neighborhood models of the effect of interspecific competition on the growth of trees](https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.8129)
 ## Main Goal:
