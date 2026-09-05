@@ -3,3 +3,5 @@
 - what's the best way to check prior and likelihood sensitivity? (e.g. powerscale stuff: $p(\theta | y) = p(\theta)^\alpha \times p(y | \theta)$ )
 - normal x half_normal conjugate
 - where to put climate in the shocks?
+- treedepth issue when going to 2nd order Taylor approx.
+- 2nd order estimates are =/0, coherent effect on big values, but people not happy with small values
