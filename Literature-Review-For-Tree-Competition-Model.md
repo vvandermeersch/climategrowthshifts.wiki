@@ -1,5 +1,15 @@
 This is the lit review page for the tree competition paper. See also [issue 144](https://github.com/vvandermeersch/climategrowthshifts/issues/144).
 
+# [Latitudinal scaling of aggregation with abundance and coexistence in forests](https://www.nature.com/articles/s41586-025-08604-z)
+## How (and if) does it measure tree growth? 
+- It doesn't measure individual tree growth from the size change. Instead, it focuses on population-level demographic processes.
+## How does it measure neighborhood? 
+- The neighborhood is defined as all trees within 15m of a focal tree. 
+- Three indices are computed on each focal tree:
+  - Conspecific Crowding (Cof): This counts the number of conspecific neighbors of the focal tree. The contribution (weight) of each neighbor of the same species is calculated as the inverse distance. 
+  - Heterospecific Crowding (Hof): Same as Cof but calculated on neighbors of a different species than the focal tree. 
+  - Heterospecific Interaction Crowding: This is an expanded version of Hof. In addition to inverse distance weighting, heterospecifics are also weighted by their relative competitive strength compared to the focal species. 
+- These indices are then used to determine the survival probability of individual trees
 # [The forestecology R package for fitting and assessing neighborhood models of the effect of interspecific competition on the growth of trees](https://onlinelibrary.wiley.com/doi/full/10.1002/ece3.8129)
 ## Main Goal:
 Provides methods for fitting and assessing "neighborhood models" to measure the effect of interspecific competition on tree growth. Addresses the lack of a statistical method for the easy application of this model. 
