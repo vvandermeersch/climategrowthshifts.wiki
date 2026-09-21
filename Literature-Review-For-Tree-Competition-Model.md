@@ -1,4 +1,12 @@
 This is the lit review page for the tree competition paper. See also [issue 144](https://github.com/vvandermeersch/climategrowthshifts/issues/144).
+# [THE PHYLOGENETIC STRUCTURE OF A NEOTROPICAL FOREST TREE COMMUNITY](https://esajournals.onlinelibrary.wiley.com/doi/10.1890/0012-9658%282006%2987%5B86%3ATPSOAN%5D2.0.CO%3B2)
+## How does it measure tree growth?
+- It doesn't measure tree growth.
+## How does it measure neighborhood? 
+- The authors divide the 50-ha forest plot into non-overlapping square quadrats at four spatial scales:10*10 m, 20*20m, 50*50m, 100*100m. At each scale, all trees and shrubs with DBH > 1cm within the same quadrat are considered a community or neighborhood.
+- They then calculate the phylogenetic relationships for each neighborhood — specifically mean pairwise phylogenetic distance (MPD) and mean nearest-neighbor phylogenetic distance (MNND). They also simulated randomized communities to compare the null distribution of phylogenetic structure and the observed phylogenetic structure to see if there's significant phylogenetic clustering.  
+## Distinction to our project?
+- This paper doesn't define a neighborhood around a focal tree. Its focus is on the phylogenetic patterns of the co-occurring species, instead of the effect of phylogeny on neighboring competition and tree growth.
 
 # [Latitudinal scaling of aggregation with abundance and coexistence in forests](https://www.nature.com/articles/s41586-025-08604-z)
 ## How (and if) does it measure tree growth? 
