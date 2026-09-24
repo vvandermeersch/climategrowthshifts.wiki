@@ -5,3 +5,4 @@
 - where to put climate in the shocks?
 - treedepth issue when going to 2nd order Taylor approx.
 - 2nd order estimates are =/0, coherent effect on big values, but people not happy with small values
+- mean(multiple cores) for each tree is ok (we did that in Banff, never changed)
