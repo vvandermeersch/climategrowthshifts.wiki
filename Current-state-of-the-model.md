@@ -37,7 +37,7 @@ array[N_species] matrix[N_all_years, N_all_years] L_cov_ind;
   {
     for(sp in 1:N_species){
       matrix[N_all_years, N_all_years] cov_ind
-      = gp_exp_quad_cov(all_years, gamma_short[sp], rho_short)
+      = gp_exp_quad_cov(all_years, gamma_short, rho_short)
       + gp_exp_quad_cov(all_years, gamma_long[sp], rho_long[sp])
       + diag_matrix(rep_vector(1e-8, N_all_years));
       
