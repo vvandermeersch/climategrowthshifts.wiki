@@ -49,7 +49,7 @@ f_ind = L_cov_ind[sp] * f_tilde_ind;
 
 | Short description | Name | Mathematical form | Domain | Stan spec. |
 | :---: | :---: | :---: | :---: | :--- | 
-| Individual functionalk behavior | `f_ind` | GP | Tree | `f_ind ~ multi_normal_cholesky(0, L_cov_ind[sp]);` |
+| Individual functional behavior | `f_ind` | GP | Tree | `f_ind ~ multi_normal_cholesky(0, L_cov_ind[sp]);` |
 
 ***
 
