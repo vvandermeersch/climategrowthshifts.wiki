@@ -62,6 +62,22 @@ f_ind = L_cov_ind[sp] * f_tilde_ind;
 | VPD slope | `beta_vpd` | Constant | Species | `mu_beta_vpd ~ normal(0, log(1.3) / 2.57);` <br> `sigma_beta_vpd ~ normal(0, log(1.3) / 2.57);` <br> `beta_vpd ~ normal(mu_beta_vpd, sigma_beta_vpd);` |
 | Climate regression | ... | Linear combination | Species x Stand | `beta_gdd[sp] * (gdd_obs - gdd0) + beta_pre[sp] * (pre_obs - pre0) + beta_vpd[sp] * (vpd_obs - vpd0)` |
 
+***
 
+#### 5. "Missing" mesoenvironment 
+
+| Short description | Name | Mathematical form | Domain | Stan spec. |
+| :---: | :---: | :---: | :---: | :--- | 
+| Amplitude | `tau_clim` | Constant | Global | `tau_clim ~ normal(0, log(2)/2.57);` |
+| Autoregressive parameter | `rho_clim ` | Constant | Global | `rho_prim_clim ~ beta(4, 2);` <br> `rho_clim = rho_prim_clim*2-1;` |
+| Intercepts | `delta_clim` | Constant | Stand x Years | `delta_clim[s][1] = 0;` <br> `delta_clim[s][i] = rho_clim * delta_clim[s][i-1] + tau_clim * delta_tilde_clim[s][i-1];` |
+| Species sensitivity | `kappa_clim` | Constant | Species | `log_kappa_clim ~ normal(0, 0.3 / 2.57);` <br> `kappa_clim = exp(log_kappa_clim);`|
+
+***
+
+The `stand x years` intercepts are scaled by `kappa_clim[sp]`, as some stands have several species that might not respond in a similar way to these variations. I also defined `sum_to_zero_vector[N_species] log_kappa_clim;` as a `sum_to_zero` vector, so the baseline is set to a _virtual_ species of reference with `kappa_clim = 1`. Maybe it was a bad idea, and I could also pick one of the species of the dataset as a reference and set `kappa_clim = 1` for this species (i.e. estimating only `[N_species-1] log_kappa_clim;`).
+
+
+***
 
 
