@@ -60,3 +60,8 @@ f_ind = L_cov_ind[sp] * f_tilde_ind;
 | GDD slope | `beta_gdd` | Constant | Species | `mu_beta_gdd ~ normal(0, log(1.3) / 2.57);` <br> `sigma_beta_gdd ~ normal(0, log(1.3) / 2.57);` <br> `beta_gdd ~ normal(mu_beta_gdd, sigma_beta_gdd);` |
 | Winter prec. slope | `beta_pre` | Constant | Species | `mu_beta_pre ~ normal(0, log(1.3) / 2.57);` <br> `sigma_beta_pre ~ normal(0, log(1.3) / 2.57);` <br> `beta_pre ~ normal(mu_beta_pre, sigma_beta_pre);` |
 | VPD slope | `beta_vpd` | Constant | Species | `mu_beta_vpd ~ normal(0, log(1.3) / 2.57);` <br> `sigma_beta_vpd ~ normal(0, log(1.3) / 2.57);` <br> `beta_vpd ~ normal(mu_beta_vpd, sigma_beta_vpd);` |
+| Climate regression | ... | Linear combination | Species x Stand | `beta_gdd[sp] * (gdd_obs - gdd0) + beta_pre[sp] * (pre_obs - pre0) + beta_vpd[sp] * (vpd_obs - vpd0)` |
+
+
+
+
