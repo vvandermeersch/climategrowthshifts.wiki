@@ -80,4 +80,11 @@ The `stand x years` intercepts are scaled by `kappa_clim[sp]`, as some stands ha
 
 ***
 
+#### 5. Idiosyncratic abrupt deviations (and missing rings)
 
+| Short description | Name | Mathematical form | Domain | Stan spec. |
+| :---: | :---: | :---: | :---: | :--- | 
+| Amplitude | `tau_idio` | Constant | Global | `tau_idio ~ normal(0, log(5) / 2.57);` |
+| Simplex | `thetas_idio` | Constant | Tree | `vector[3] thetas_baseline = [100, 20, 1]';` <br> `real omega_thetas = 10;` <br> `vector[3] alphas = thetas_baseline / omega_thetas + ones;` <br> `thetas_idio[t] ~ dirichlet(alphas);`|
+
+`thetas_idio[t][2]` is the probability of an abrupt deviation ("idiosyncratic shock"), `thetas_idio[t][3]` is the probability of a missing ring ("idiosyncratic shutdown").
