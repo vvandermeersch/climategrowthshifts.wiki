@@ -15,7 +15,7 @@
 | Short description | Name | Mathematical form | Domain | Stan spec. |
 | :---: | :---: | :---: | :---: | :--- | 
 | Length scale | `rho_short` | Constant | Global (was _Species_ before) | `rho_short ~ lognormal(log(2.5), 0.3);` |
-| Marginal variation | `log_gamma_short` | Constant | Species | `mu_log_gamma_short ~ normal(log(0.22), 0.58);` <br> `sigma_log_gamma_short ~ normal(0, 0.5);` <br> `log_gamma_short ~ normal(mu_log_gamma_short, sigma_log_gamma_short);`  |
+| Marginal variation | `log_gamma_short` | Constant | Global (was _Species_ before) | `log_gamma_short ~ normal(log(0.22), 0.58);`  |
 
 ***
 
