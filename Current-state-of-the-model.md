@@ -95,8 +95,8 @@ The `stand x years` intercepts are scaled by `kappa_clim[sp]`, as some stands ha
 | :---: | :---: | :---: | :---: | :--- | 
 | Amplitude | `tau_conc` | Constant | Species | `mu_log_tau_conc ~ normal(log(1), 0.5);` <br> `sigma_log_tau_conc ~ normal(0, 0.5);` <br> `tau_conc ~ lognormal(mu_log_tau_conc, sigma_log_tau_conc);`|
 | Baseline probability of stand-level event (intercept) | `logit_phi_sck` | Constant | Stand | `mu_phi ~ normal(-2.17, 0.35);` <br> `sigma_phi ~ normal(0, 0.7);` <br> `logit_phi_sck ~ normal(mu_phi, sigma_phi);`|
-| VPD slope | `beta_phi_vpd` | Constant | Global | ``|
-| Winter precipitation slope | `beta_phi_pre` | Constant | Global | ``|
+| VPD slope | `beta_phi_vpd` | Constant | Global | `beta_phi_vpd ~ normal(0, 0.3);` |
+| Winter precipitation slope | `beta_phi_pre` | Constant | Global | `beta_phi_pre ~ normal(0, 0.3);`|
 | Stand-level event probability | `phi_sck` | Linear combination | Stand x Year | `phi_sck =  inv_logit(mu_phi + logit_phi_sck[st] + beta_phi_vpd * (vpd_obs[stand,year] - vpd0) + beta_phi_pre * (pre_obs[stand,year] - pre0));` |
 
 **Oct. 8: I'm stopping here because I spotted a huge mistake.**
