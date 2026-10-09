@@ -1,7 +1,7 @@
 - Individual GPs: microenv., allometry, and shifts in length scale estimates... Can one GP do the job of two GPs (if it seems to capture the same functional behavior)
 - WTF is Pareto min. sample size? (from StanCon)
 - What's the best way to check prior and likelihood sensitivity? (e.g. powerscale stuff: $p(\theta | y) = p(\theta)^\alpha \times p(y | \theta)$, from StanCon)
-- ~~normal x half_normal conjugate~~ **indeed it's a skew normal!**
+- ~~normal x half_normal conjugate~~ **already discussed this on Zoom, indeed it's a skew normal!**
 - Where to put climate in the shocks? Right now on `phi` (`p(event)`), could climate impact `omega`, `p(shock | event)`?
 - Treedepth issue when going to 2nd order Taylor approx.
 - ~~2nd order estimates are =/0, coherent effect on big values, but people not happy with small values~~ **already discussed this on Zoom, take the log(predictors)**!
