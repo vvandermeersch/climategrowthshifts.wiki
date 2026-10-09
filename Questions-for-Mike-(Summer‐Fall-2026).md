@@ -1,8 +1,9 @@
-- individual GPs: microenv., allometry, and shifts in length scale estimates
-- wtf Pareto min. sample size?
-- what's the best way to check prior and likelihood sensitivity? (e.g. powerscale stuff: $p(\theta | y) = p(\theta)^\alpha \times p(y | \theta)$ )
-- normal x half_normal conjugate
-- where to put climate in the shocks?
-- treedepth issue when going to 2nd order Taylor approx.
-- 2nd order estimates are =/0, coherent effect on big values, but people not happy with small values
-- mean(multiple cores) for each tree is ok (we did that in Banff, never changed), but I think you had a justification
+- Individual GPs: microenv., allometry, and shifts in length scale estimates... Can one GP do the job of two GPs (if it seems to capture the same functional behavior)
+- WTF is Pareto min. sample size? (from StanCon)
+- What's the best way to check prior and likelihood sensitivity? (e.g. powerscale stuff: $p(\theta | y) = p(\theta)^\alpha \times p(y | \theta)$, from StanCon)
+- ~~normal x half_normal conjugate~~ **indeed it's a skew normal!**
+- Where to put climate in the shocks? Right now on `phi` (`p(event)`), could climate impact `omega`, `p(shock | event)`?
+- Treedepth issue when going to 2nd order Taylor approx.
+- ~~2nd order estimates are =/0, coherent effect on big values, but people not happy with small values~~ **already discussed this on Zoom, take the log(predictors)**!
+- Is taking mean(multiple cores) for each tree ok (we did that in Banff, and we never changed)? I think you had a geometrical justification
+- How can we reconstruct past climate? For example, could VPD and precipitation be a latent variable when unobserved?
