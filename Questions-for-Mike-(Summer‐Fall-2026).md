@@ -7,3 +7,4 @@
 - ~~2nd order estimates are =/0, coherent effect on big values, but people not happy with small values~~ **already discussed this on Zoom, take the log(predictors)**!
 - Is taking mean(multiple cores) for each tree ok (we did that in Banff, and we never changed)? I think you had a geometrical justification
 - How can we reconstruct past climate? For example, could VPD and precipitation be a latent variable when unobserved?
+- How to show the importance of shocks? Run a version without shocks and compare posteriors (model with and without shocks), then you can argue that the inferences you're getting without shocks are problematic. ... or (asks Victor) should we just show some predictions without shocks (in some particular years where it is obvious)?
